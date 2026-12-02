@@ -1,0 +1,752 @@
+/* ============================================================
+   Service detail — Dr. Emebet Special Dental Clinic
+   ============================================================ */
+
+.hero {
+  padding: 8.4rem 3.3rem 6.4rem;
+}
+
+.crumb {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding-bottom: 2.2rem;
+  border-bottom: 1px solid #d8d8d8;
+  font-size: 1.35rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray-dark);
+}
+
+.crumbLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.3rem;
+}
+
+.crumbLinks a {
+  transition: color 0.25s ease;
+}
+
+.crumbLinks a:hover {
+  color: var(--ink);
+}
+
+.crumbLinks span {
+  color: #b5b5b5;
+}
+
+.crumbNum {
+  flex: none;
+  color: var(--gray);
+}
+
+.title {
+  max-width: 118rem;
+  margin-top: 5rem;
+  font-size: 10rem;
+  font-weight: 400;
+  line-height: 0.86;
+  letter-spacing: -0.06em;
+}
+
+.heroFoot {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6rem;
+  align-items: end;
+  margin-top: 4.6rem;
+}
+
+.lead {
+  max-width: 74rem;
+  font-size: 2.5rem;
+  font-weight: 300;
+  line-height: 1.4;
+  color: var(--gray-dark);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.call {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding-left: 0.4rem;
+  font-size: 1.6rem;
+  color: var(--gray-dark);
+  transition: color 0.25s ease;
+}
+
+.call svg {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+.call:hover {
+  color: var(--ink);
+}
+
+.media {
+  position: relative;
+  margin: 0 3.3rem;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: #ddd;
+}
+
+.media::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 40%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.45), transparent);
+  pointer-events: none;
+}
+
+.media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.2 / 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.mediaMeta {
+  position: absolute;
+  right: 3rem;
+  bottom: 2.8rem;
+  left: 3rem;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  font-size: 1.3rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ---------- overview ---------- */
+
+.overview {
+  display: grid;
+  grid-template-columns: 34rem minmax(0, 1fr);
+  gap: 8rem;
+  padding: 10rem 3.3rem;
+}
+
+.overviewSide {
+  position: relative;
+}
+
+.departmentNo {
+  display: block;
+  margin-top: 4rem;
+  font-size: 8rem;
+  font-weight: 200;
+  line-height: 1;
+  letter-spacing: -0.07em;
+  color: #dedede;
+}
+
+.overviewSide p {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 2rem;
+  font-size: 1.3rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+
+.overviewSide strong {
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.overviewBody {
+  max-width: 100rem;
+}
+
+.overviewBody p {
+  font-size: 2.6rem;
+  font-weight: 300;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.overviewBody p + p {
+  margin-top: 2.4rem;
+  color: var(--gray-dark);
+}
+
+/* ---------- what we treat ---------- */
+
+.treats {
+  padding: 0 3.3rem 10rem;
+}
+
+.treatsHead {
+  display: grid;
+  grid-template-columns: 1fr 40rem;
+  gap: 6rem;
+  align-items: end;
+  padding-bottom: 5rem;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.sectionTitle {
+  margin-top: 3rem;
+  font-size: 7rem;
+  font-weight: 400;
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+}
+
+.treatsLead {
+  padding-bottom: 0.8rem;
+  font-size: 1.8rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: var(--gray-dark);
+}
+
+.treatList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 6rem;
+}
+
+.treatItem {
+  display: grid;
+  grid-template-columns: 4.4rem 1fr;
+  gap: 1.8rem;
+  align-items: baseline;
+  padding: 2.5rem 0;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.treatItem span {
+  font-size: 1.25rem;
+  letter-spacing: 0.1em;
+  color: var(--gray);
+}
+
+.treatItem p {
+  font-size: 2rem;
+  font-weight: 300;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- what a visit may include ---------- */
+
+.includes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8rem;
+  margin: 0 3.3rem;
+  padding: 7rem 6rem;
+  border-radius: var(--radius);
+  background: #111
+    url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193616/dremebet/img/bg-black.png")
+    center / cover no-repeat;
+  color: var(--white);
+}
+
+.includesText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.includesTitle {
+  margin-top: 3rem;
+  font-size: 6.4rem;
+  font-weight: 400;
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+}
+
+.includesTitle em {
+  font-weight: 200;
+  color: #a8a8a8;
+}
+
+.includesText > p {
+  max-width: 52rem;
+  margin-top: 2.8rem;
+  font-size: 1.8rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: #b7b7b7;
+}
+
+.includesText :global(.btn) {
+  margin-top: 3.6rem;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.includesText :global(.btn):hover {
+  background: #e5e5e5;
+}
+
+.includeList {
+  align-self: end;
+}
+
+.includeList li {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  gap: 2rem;
+  align-items: baseline;
+  padding: 2.6rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.includeList li:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.includeList span {
+  font-size: 1.25rem;
+  letter-spacing: 0.1em;
+  color: #7d7d7d;
+}
+
+.includeList p {
+  font-size: 1.9rem;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+/* ---------- related ---------- */
+
+.related {
+  padding: 10rem 3.3rem 2rem;
+}
+
+.relatedHead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 4rem;
+  padding-bottom: 4rem;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.allServices {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 0.6rem;
+  font-size: 1.5rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gray-dark);
+  transition: color 0.25s ease;
+}
+
+.allServices svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.allServices:hover {
+  color: var(--ink);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  margin-top: 4rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: var(--ink);
+}
+
+.cardMedia {
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: #ddd;
+}
+
+.cardMedia img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: scale 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover .cardMedia img,
+.card:focus-visible .cardMedia img {
+  scale: 1.05;
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2.2rem;
+  font-size: 1.3rem;
+  letter-spacing: 0.1em;
+  color: var(--gray);
+}
+
+.cardTop svg {
+  width: 1.7rem;
+  height: 1.7rem;
+  transition: transform 0.35s ease;
+}
+
+.card:hover .cardTop svg,
+.card:focus-visible .cardTop svg {
+  transform: rotate(45deg);
+}
+
+.card h3 {
+  margin-top: 1.2rem;
+  font-size: 2.8rem;
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.card p {
+  margin-top: 1.2rem;
+  font-size: 1.5rem;
+  font-weight: 300;
+  line-height: 1.45;
+  color: var(--gray-dark);
+}
+
+/* ---------- closing cta ---------- */
+
+.cta {
+  padding: 9rem 3.3rem 10rem;
+}
+
+.ctaCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 6rem;
+  border-radius: var(--radius);
+  background: var(--light)
+    url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193618/dremebet/img/bg-white.png")
+    center / cover no-repeat;
+}
+
+.ctaCard h2 {
+  margin-top: 3rem;
+  font-size: 7rem;
+  font-weight: 400;
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+}
+
+.ctaCard > p {
+  max-width: 64rem;
+  margin-top: 2.4rem;
+  font-size: 1.9rem;
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--gray-dark);
+}
+
+.ctaActions {
+  display: flex;
+  align-items: center;
+  gap: 3.2rem;
+  margin-top: 4rem;
+}
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 1023px) {
+  .hero {
+    padding: 5.6rem 3.8rem 4.8rem;
+  }
+
+  .title {
+    margin-top: 3.8rem;
+    font-size: 7.4rem;
+  }
+
+  .heroFoot {
+    grid-template-columns: 1fr;
+    gap: 3.2rem;
+    margin-top: 3.6rem;
+  }
+
+  .lead {
+    font-size: 2.2rem;
+  }
+
+  .actions {
+    flex-direction: row;
+    align-items: center;
+    gap: 2.4rem;
+  }
+
+  .media {
+    margin: 0 3.8rem;
+  }
+
+  .media img {
+    aspect-ratio: 1.9 / 1;
+  }
+
+  .mediaMeta {
+    right: 2.2rem;
+    bottom: 2rem;
+    left: 2.2rem;
+    font-size: 1.15rem;
+  }
+
+  .overview {
+    grid-template-columns: 1fr;
+    gap: 3.6rem;
+    padding: 6.4rem 3.8rem;
+  }
+
+  .overviewSide {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+    gap: 2rem;
+  }
+
+  .departmentNo {
+    margin-top: 0;
+    font-size: 6rem;
+  }
+
+  .overviewSide p {
+    grid-column: 1 / -1;
+    margin-top: 0;
+  }
+
+  .overviewBody p {
+    font-size: 2.3rem;
+  }
+
+  .treats {
+    padding: 0 3.8rem 6.4rem;
+  }
+
+  .treatsHead {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    padding-bottom: 3.6rem;
+  }
+
+  .sectionTitle {
+    font-size: 5.4rem;
+  }
+
+  .treatsLead {
+    max-width: 58rem;
+    font-size: 1.7rem;
+  }
+
+  .treatList {
+    grid-template-columns: 1fr;
+    column-gap: 0;
+  }
+
+  .treatItem p {
+    font-size: 1.9rem;
+  }
+
+  .includes {
+    grid-template-columns: 1fr;
+    gap: 4.8rem;
+    margin: 0 3.8rem;
+    padding: 5rem 4rem;
+  }
+
+  .includesTitle {
+    font-size: 5.2rem;
+  }
+
+  .includeList {
+    align-self: start;
+  }
+
+  .related {
+    padding: 6.4rem 3.8rem 2rem;
+  }
+
+  .relatedHead {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2.4rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+
+  .cardMedia img {
+    aspect-ratio: 2 / 1;
+  }
+
+  .cta {
+    padding: 5rem 3.8rem 6rem;
+  }
+
+  .ctaCard {
+    padding: 4.4rem 3.6rem;
+  }
+
+  .ctaCard h2 {
+    font-size: 5.4rem;
+  }
+
+  .ctaActions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2.2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 4.4rem 2.4rem 3.6rem;
+  }
+
+  .crumb {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.2rem;
+    font-size: 1.2rem;
+  }
+
+  .title {
+    font-size: 5.6rem;
+  }
+
+  .lead {
+    font-size: 1.9rem;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.8rem;
+  }
+
+  .media {
+    margin: 0 2.4rem;
+    border-radius: 1.4rem;
+  }
+
+  .media img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .mediaMeta {
+    right: 1.6rem;
+    bottom: 1.5rem;
+    left: 1.6rem;
+    flex-direction: column;
+    gap: 0.4rem;
+    font-size: 1.05rem;
+  }
+
+  .overview {
+    padding: 5rem 2.4rem;
+  }
+
+  .overviewBody p {
+    font-size: 2rem;
+  }
+
+  .treats {
+    padding: 0 2.4rem 5.4rem;
+  }
+
+  .sectionTitle {
+    font-size: 4.4rem;
+  }
+
+  .treatItem {
+    grid-template-columns: 3.4rem 1fr;
+    gap: 1.2rem;
+    padding: 2rem 0;
+  }
+
+  .treatItem p {
+    font-size: 1.75rem;
+  }
+
+  .includes {
+    margin: 0 2.4rem;
+    padding: 4rem 2.4rem;
+    border-radius: 1.6rem;
+  }
+
+  .includesTitle {
+    font-size: 4.2rem;
+  }
+
+  .includesText > p {
+    font-size: 1.65rem;
+  }
+
+  .includeList li {
+    grid-template-columns: 3rem 1fr;
+    gap: 1.4rem;
+    padding: 2.1rem 0;
+  }
+
+  .includeList p {
+    font-size: 1.7rem;
+  }
+
+  .related {
+    padding: 5.4rem 2.4rem 1rem;
+  }
+
+  .card h3 {
+    font-size: 2.6rem;
+  }
+
+  .cta {
+    padding: 4rem 2.4rem 5rem;
+  }
+
+  .ctaCard {
+    padding: 3.4rem 2.4rem;
+  }
+
+  .ctaCard h2 {
+    font-size: 4.2rem;
+  }
+
+  .ctaCard > p {
+    font-size: 1.65rem;
+  }
+}

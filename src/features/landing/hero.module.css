@@ -1,0 +1,258 @@
+.hero {
+  padding: 2rem 2.8rem 0 3.3rem;
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 921fr 900fr;
+  gap: 3.8rem;
+}
+
+.card {
+  position: relative;
+  height: 92.5rem;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* ---------- outsized wordmark ---------- */
+
+.logo {
+  position: absolute;
+  top: -0.2rem;
+  left: 8.2rem;
+  font-family: var(--font-display);
+  font-size: 32rem;
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+
+.logoGap {
+  color: var(--ink);
+}
+
+.logoDark {
+  color: var(--ink);
+}
+
+.logoLight {
+  color: var(--white);
+  left: calc(8.2rem - 100% * 921 / 900 - 3.8rem);
+}
+
+.logoMobile {
+  display: none;
+}
+
+/* ---------- light card ---------- */
+
+.cardLight {
+  padding: 39rem 6rem 0;
+}
+
+.title {
+  position: relative;
+  z-index: 1;
+  font-size: 7.6rem;
+  font-weight: 400;
+  line-height: 0.8;
+  letter-spacing: -0.05em;
+}
+
+.titleLine {
+  display: block;
+}
+
+.titleLineStrong {
+  font-weight: 500;
+}
+
+.title em {
+  font-weight: 300;
+  letter-spacing: -0.06em;
+}
+
+.tooth {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 92.1rem;
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+}
+
+/* ---------- dark card ---------- */
+
+.cardDark {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 37.6rem 5.9rem 7.9rem 6.1rem;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 4rem;
+}
+
+.lead {
+  max-width: 44rem;
+  margin-top: -0.4rem;
+  font-size: 4.2rem;
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+.video {
+  flex-shrink: 0;
+  width: 34.6rem;
+  aspect-ratio: 346 / 232;
+  border-radius: 1.2rem;
+}
+
+.text {
+  max-width: 75rem;
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 0.95;
+  color: var(--gray);
+}
+
+/* the scroll hint only exists on phones */
+.scroll {
+  display: none;
+}
+
+/* ---------- mobile ---------- */
+
+@media (max-width: 1023px) {
+  .hero {
+    padding: 1.6rem 1.6rem 0;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .logo {
+    display: none;
+  }
+
+  .card {
+    height: auto;
+    border-radius: 1.6rem;
+  }
+
+  .cardLight {
+    height: calc((100vw - 3.2rem) * 0.78);
+    padding: 4rem 1.6rem 0;
+  }
+
+  .title {
+    font-size: calc((100vw - 3.2rem) / 10.4);
+    line-height: 0.8;
+    text-align: center;
+  }
+
+  .titleLineStrong {
+    font-weight: 400;
+  }
+
+  .tooth {
+    position: absolute;
+    top: 6%;
+    left: 0;
+    bottom: auto;
+    width: 100%;
+  }
+
+  /* outlined wordmark between the cards */
+  .logoMobile {
+    display: block;
+    height: 1.11em;
+    margin: calc(0.6rem - 0.185em) 0 0;
+    font-family: var(--font-display);
+    font-size: calc((100vw - 3.2rem) / 7.15);
+    line-height: 1;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-align: center;
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--ink);
+    user-select: none;
+    pointer-events: none;
+  }
+
+  .cardDark {
+    gap: 3.2rem;
+    margin-top: 0.2rem;
+    padding: 4.4rem 2.6rem;
+    border-radius: 1.6rem;
+  }
+
+  .top {
+    gap: 3.2rem;
+  }
+
+  .lead {
+    max-width: none;
+    margin-top: 0;
+    font-size: calc((100vw - 3.2rem) / 15.4);
+    line-height: 0.85;
+  }
+
+  .video {
+    display: block;
+    width: 45%;
+    border-radius: 0.8rem;
+  }
+
+  .text {
+    font-size: calc((100vw - 3.2rem) / 26.5);
+    line-height: 0.95;
+  }
+
+  .scroll {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 4.4rem;
+    height: 4.4rem;
+    margin: 1.2rem auto 0;
+    color: var(--ink);
+    animation: scrollHint 1.6s ease-in-out infinite;
+  }
+
+  .scroll svg {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+
+@keyframes scrollHint {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(0.8rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll {
+    animation: none;
+  }
+}

@@ -1,0 +1,1001 @@
+/* ============================================================
+   Technology page — Dr. Emebet Special Dental Clinic
+   ============================================================ */
+
+.hero {
+  padding: 9rem 3.3rem 8rem;
+}
+
+.heroTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding-bottom: 2.4rem;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.heroAside {
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray-dark);
+}
+
+.title {
+  margin-top: 5.6rem;
+  font-size: 12rem;
+  font-weight: 400;
+  line-height: 0.8;
+  letter-spacing: -0.06em;
+}
+
+.title em {
+  font-weight: 200;
+  color: var(--gray-dark);
+}
+
+.heroFoot {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 7rem;
+  align-items: end;
+  margin-top: 4.8rem;
+}
+
+.lead {
+  max-width: 78rem;
+  font-size: 2.6rem;
+  font-weight: 300;
+  line-height: 1.38;
+  color: var(--gray-dark);
+}
+
+.heroActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.call {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding-left: 0.4rem;
+  font-size: 1.6rem;
+  color: var(--gray-dark);
+  transition: color 0.25s ease;
+}
+
+.call svg {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+.call:hover {
+  color: var(--ink);
+}
+
+/* ---------- facts ---------- */
+
+.statsSection {
+  margin: 0 3.3rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 5.4rem 4rem;
+  border-radius: var(--radius);
+  background: #111
+    url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193616/dremebet/img/bg-black.png")
+    center / cover no-repeat;
+  color: var(--white);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  padding: 0 3rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.stat:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.statValue {
+  font-size: 5.8rem;
+  font-weight: 300;
+  line-height: 0.9;
+  letter-spacing: -0.07em;
+}
+
+.statLabel {
+  max-width: 24rem;
+  margin-top: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 300;
+  line-height: 1.35;
+  color: #9a9a9a;
+}
+
+/* ---------- ecosystem ---------- */
+
+.ecosystem {
+  padding: 12rem 3.3rem 11rem;
+}
+
+.ecosystemGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 64rem;
+  gap: 8rem;
+  align-items: center;
+}
+
+.ecosystemTitle {
+  margin-top: 3.2rem;
+  font-size: 8rem;
+  font-weight: 400;
+  line-height: 0.86;
+  letter-spacing: -0.055em;
+}
+
+.ecosystemTitle em {
+  font-weight: 200;
+  color: var(--gray-dark);
+}
+
+.ecosystemBody {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  max-width: 78rem;
+  margin-top: 4.6rem;
+}
+
+.ecosystemBody p {
+  font-size: 2rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: var(--gray-dark);
+}
+
+.ecosystemBody p:first-child {
+  font-size: 2.35rem;
+  color: var(--ink);
+}
+
+.ecosystemMedia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4rem;
+}
+
+.ecoShot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 30rem;
+  padding: 2rem;
+  overflow: hidden;
+  border-radius: 1.6rem;
+  background: var(--light)
+    url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193618/dremebet/img/bg-white.png")
+    center / cover no-repeat;
+}
+
+.ecoShotWide {
+  grid-column: 1 / -1;
+  height: 34rem;
+}
+
+.ecoShot img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ---------- digital chain ---------- */
+
+.chain {
+  margin: 0 3.3rem;
+  padding: 7.5rem 5rem 5.8rem;
+  border-radius: var(--radius);
+  background: #111
+    url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193616/dremebet/img/bg-black.png")
+    center / cover no-repeat;
+  color: var(--white);
+}
+
+.chainHead {
+  display: grid;
+  grid-template-columns: 1fr 44rem;
+  gap: 6rem;
+  align-items: end;
+}
+
+.chainTitle {
+  margin-top: 3.2rem;
+  font-size: 7.6rem;
+  font-weight: 400;
+  line-height: 0.85;
+  letter-spacing: -0.055em;
+}
+
+.chainTitle em {
+  font-weight: 200;
+  color: #a8a8a8;
+}
+
+.chainLead {
+  padding-bottom: 0.8rem;
+  font-size: 1.8rem;
+  font-weight: 300;
+  line-height: 1.5;
+  color: #9a9a9a;
+}
+
+.chainSteps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 7rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.chainStep {
+  display: flex;
+  flex-direction: column;
+  min-height: 28rem;
+  padding: 3.2rem 3.6rem 2rem 0;
+}
+
+.chainStep + .chainStep {
+  padding-left: 3.6rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.chainIndex {
+  font-size: 1.3rem;
+  letter-spacing: 0.14em;
+  color: #7d7d7d;
+}
+
+.chainStep h3 {
+  margin-top: auto;
+  font-size: 3.6rem;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+
+.chainStep p {
+  margin-top: 1.8rem;
+  font-size: 1.55rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: #a8a8a8;
+}
+
+/* ---------- systems ---------- */
+
+.systems {
+  padding: 12rem 3.3rem 10rem;
+}
+
+.systemsHead {
+  display: grid;
+  grid-template-columns: 1fr 44rem;
+  gap: 6rem;
+  align-items: end;
+}
+
+.systemsTitle {
+  margin-top: 3.2rem;
+  font-size: 8rem;
+  font-weight: 400;
+  line-height: 0.86;
+  letter-spacing: -0.055em;
+}
+
+.systemsTitle em {
+  font-weight: 200;
+  color: var(--gray-dark);
+}
+
+.systemsLead {
+  padding-bottom: 0.8rem;
+  font-size: 2.1rem;
+  font-weight: 300;
+  line-height: 1.5;
+  color: #333;
+}
+
+.systemList {
+  margin-top: 7rem;
+  border-top: 1px solid #d8d8d8;
+}
+
+.system {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  gap: 8rem;
+  align-items: center;
+  padding: 8rem 0;
+}
+
+.systemBlock + .systemBlock {
+  border-top: 1px solid #d8d8d8;
+}
+
+.systemReverse .systemMediaWrap {
+  order: 2;
+}
+
+.systemMedia {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  min-height: 54rem;
+  padding: 4rem;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--light)
+    url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193618/dremebet/img/bg-white.png")
+    center / cover no-repeat;
+}
+
+.systemMedia img {
+  width: auto;
+  max-width: 100%;
+  max-height: 46rem;
+  object-fit: contain;
+}
+
+.systemMedia[data-multiple="true"] img {
+  max-width: calc(50% - 1rem);
+  max-height: 42rem;
+}
+
+.systemBody {
+  max-width: 70rem;
+}
+
+.systemMeta {
+  display: flex;
+  align-items: baseline;
+  gap: 1.6rem;
+}
+
+.systemIndex {
+  font-size: 1.3rem;
+  letter-spacing: 0.14em;
+  color: var(--gray);
+}
+
+.systemLabel {
+  font-size: 1.35rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #333;
+}
+
+.systemTitle {
+  margin-top: 3rem;
+  font-size: 5.6rem;
+  font-weight: 400;
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+}
+
+.systemNote {
+  margin-top: 1.4rem;
+  font-size: 1.4rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #5a5a5a;
+}
+
+.systemText {
+  max-width: 64rem;
+  margin-top: 2.8rem;
+  font-size: 2.15rem;
+  font-weight: 300;
+  line-height: 1.52;
+  color: #333;
+}
+
+.systemFacts {
+  display: flex;
+  flex-direction: column;
+  margin-top: 3.2rem;
+  border-top: 1px solid #dedede;
+}
+
+.systemFacts li {
+  position: relative;
+  padding: 1.5rem 0 1.5rem 2.2rem;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 1.85rem;
+  font-weight: 300;
+  line-height: 1.45;
+  color: #333;
+}
+
+.systemFacts li::before {
+  position: absolute;
+  top: 2.15rem;
+  left: 0;
+  width: 0.6rem;
+  height: 0.6rem;
+  background: var(--ink);
+  content: "";
+}
+
+/* ---------- imaging strip ---------- */
+
+.imaging {
+  padding: 0 0 8rem;
+}
+
+.imagingHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #dedede;
+  font-size: 1.3rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #5a5a5a;
+}
+
+.imagingGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.3rem;
+  margin-top: 2rem;
+}
+
+.imagingItem figure {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.imagingFrame {
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 1.2rem;
+  background: #0b0b0b;
+}
+
+.imagingFrame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.imagingItem figcaption {
+  font-size: 1.4rem;
+  letter-spacing: 0.06em;
+  color: #333;
+}
+
+/* ---------- materials ---------- */
+
+.materials {
+  padding: 0 3.3rem 12rem;
+}
+
+.materialsGrid {
+  display: grid;
+  grid-template-columns: 48rem minmax(0, 1fr);
+  gap: 8rem;
+  align-items: start;
+}
+
+.materialsIntro {
+  position: sticky;
+  top: 14rem;
+}
+
+.materialsTitle {
+  margin-top: 3.2rem;
+  font-size: 6.4rem;
+  font-weight: 400;
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+}
+
+.materialsTitle em {
+  font-weight: 200;
+  color: var(--gray-dark);
+}
+
+.materialsText {
+  margin-top: 3.4rem;
+  font-size: 1.75rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: var(--gray-dark);
+}
+
+.implantGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.implant {
+  display: flex;
+  flex-direction: column;
+  padding: 1.6rem 1.6rem 2.6rem;
+  border-radius: 1.8rem;
+  background: var(--light)
+    url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193618/dremebet/img/bg-white.png")
+    center / cover no-repeat;
+}
+
+.implantMedia {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 1.2rem;
+  background: var(--white);
+}
+
+.implantMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.implant h3 {
+  margin-top: 2.2rem;
+  font-size: 2.4rem;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+.implant p {
+  margin-top: 0.9rem;
+  font-size: 1.35rem;
+  font-weight: 300;
+  line-height: 1.4;
+  color: var(--gray-dark);
+}
+
+/* ---------- closing ---------- */
+
+.closing {
+  padding: 0 3.3rem 10rem;
+}
+
+.closingCard {
+  padding: 7rem;
+  border-radius: var(--radius);
+  background: #111
+    url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193616/dremebet/img/bg-black.png")
+    center / cover no-repeat;
+  color: var(--white);
+}
+
+.quote {
+  max-width: 118rem;
+  margin-top: 5rem;
+  font-size: 5.6rem;
+  font-weight: 300;
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+  color: #f0f0f0;
+}
+
+.closingFoot {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8rem;
+  align-items: end;
+  margin-top: 7rem;
+  padding-top: 4.4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.closingFoot h2 {
+  max-width: 76rem;
+  font-size: 4.2rem;
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+
+.closingFoot p {
+  max-width: 66rem;
+  margin-top: 2rem;
+  font-size: 1.75rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: #a8a8a8;
+}
+
+.closingActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2.2rem;
+}
+
+.book {
+  background: var(--white);
+  color: var(--ink);
+}
+
+.book:hover {
+  background: var(--light);
+}
+
+.book :global(.btnIcon) {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.closingCall {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  font-size: 1.8rem;
+  transition: border-color 0.25s ease;
+}
+
+.closingCall svg {
+  width: 2.2rem;
+  height: 2.2rem;
+}
+
+.closingCall:hover {
+  border-color: var(--white);
+}
+
+/* ---------- tablet & mobile ---------- */
+
+@media (max-width: 1023px) {
+  .hero :global(.sectionLabel),
+  .ecosystem :global(.sectionLabel),
+  .chain :global(.sectionLabel),
+  .systems :global(.sectionLabel),
+  .materials :global(.sectionLabel),
+  .closingCard :global(.sectionLabel) {
+    gap: 1rem;
+    font-size: 2.5rem;
+    white-space: nowrap;
+  }
+
+  .hero {
+    padding: 5rem 1.6rem 4.4rem;
+  }
+
+  .heroTop {
+    padding-bottom: 1.6rem;
+  }
+
+  .heroAside {
+    display: none;
+  }
+
+  .title {
+    margin-top: 3.2rem;
+    font-size: calc((100vw - 3.2rem) / 9.6);
+    line-height: 0.84;
+  }
+
+  .heroFoot {
+    grid-template-columns: 1fr;
+    gap: 2.8rem;
+    margin-top: 2.8rem;
+  }
+
+  .lead {
+    font-size: 1.65rem;
+    line-height: 1.5;
+  }
+
+  .heroActions {
+    flex-direction: row;
+    align-items: center;
+    gap: 2.2rem;
+  }
+
+  .statsSection {
+    margin: 0 1.6rem;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+    padding: 3rem 2rem;
+    border-radius: 1.4rem;
+  }
+
+  .stat {
+    padding: 0 1.2rem;
+  }
+
+  .stat:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .stat:nth-child(even) {
+    padding-left: 2.4rem;
+  }
+
+  .stat:nth-child(n + 3) {
+    margin-top: 2.4rem;
+    padding-top: 2.4rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .statValue {
+    font-size: 3.4rem;
+  }
+
+  .statLabel {
+    margin-top: 1rem;
+    font-size: 1.25rem;
+  }
+
+  .ecosystem {
+    padding: 6rem 1.6rem 6rem;
+  }
+
+  .ecosystemGrid {
+    grid-template-columns: 1fr;
+    gap: 3.6rem;
+  }
+
+  .ecosystemTitle {
+    margin-top: 2.2rem;
+    font-size: calc((100vw - 3.2rem) / 9.6);
+    line-height: 0.9;
+  }
+
+  .ecosystemBody {
+    gap: 1.8rem;
+    margin-top: 3rem;
+  }
+
+  .ecosystemBody p,
+  .ecosystemBody p:first-child {
+    font-size: 1.55rem;
+    line-height: 1.55;
+  }
+
+  .ecoShot {
+    height: 16rem;
+    padding: 1.2rem;
+    border-radius: 1.2rem;
+  }
+
+  .ecoShotWide {
+    height: 22rem;
+  }
+
+  .chain {
+    margin: 0 1.6rem;
+    padding: 4.6rem 2.4rem 3.4rem;
+    border-radius: 1.4rem;
+  }
+
+  .chainHead,
+  .systemsHead {
+    grid-template-columns: 1fr;
+    gap: 2.8rem;
+  }
+
+  .chainTitle {
+    margin-top: 2.2rem;
+    font-size: calc((100vw - 3.2rem) / 10.5);
+    line-height: 0.9;
+  }
+
+  .chainLead {
+    font-size: 1.55rem;
+  }
+
+  .chainSteps {
+    grid-template-columns: 1fr;
+    margin-top: 4.6rem;
+  }
+
+  .chainStep {
+    min-height: 0;
+    padding: 2.8rem 0;
+  }
+
+  .chainStep + .chainStep {
+    padding-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+    border-left: 0;
+  }
+
+  .chainStep h3 {
+    margin-top: 2rem;
+    font-size: 2.8rem;
+  }
+
+  .chainStep p {
+    margin-top: 1.2rem;
+    font-size: 1.45rem;
+  }
+
+  .systems {
+    padding: 6rem 1.6rem 6rem;
+  }
+
+  .systemsTitle {
+    margin-top: 2.2rem;
+    font-size: calc((100vw - 3.2rem) / 9.6);
+    line-height: 0.9;
+  }
+
+  .systemsLead {
+    font-size: 1.7rem;
+    color: #333;
+  }
+
+  .systemList {
+    margin-top: 4.6rem;
+  }
+
+  .system {
+    grid-template-columns: 1fr;
+    gap: 3.2rem;
+    padding: 4.4rem 0;
+  }
+
+  .systemReverse .systemMediaWrap {
+    order: 0;
+  }
+
+  .systemMedia {
+    min-height: 30rem;
+    padding: 2rem;
+    gap: 1.2rem;
+    border-radius: 1.4rem;
+  }
+
+  .systemMedia img {
+    max-height: 26rem;
+  }
+
+  .systemMedia[data-multiple="true"] img {
+    max-height: 23rem;
+  }
+
+  .systemTitle {
+    margin-top: 2.2rem;
+    font-size: 4rem;
+  }
+
+  .systemNote {
+    margin-top: 1rem;
+  }
+
+  .systemText {
+    margin-top: 2rem;
+    font-size: 1.68rem;
+  }
+
+  .systemFacts {
+    margin-top: 2.4rem;
+  }
+
+  .systemFacts li {
+    padding: 1.3rem 0 1.3rem 1.9rem;
+    font-size: 1.55rem;
+  }
+
+  .systemFacts li::before {
+    top: 1.9rem;
+  }
+
+  .imaging {
+    padding-bottom: 5rem;
+  }
+
+  .imagingGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .imagingHead {
+    font-size: 1.25rem;
+  }
+
+  .closingCard :global(.sectionLabel) {
+    gap: 0.8rem;
+    font-size: 1.85rem;
+  }
+
+  .materials {
+    padding: 0 1.6rem 6rem;
+  }
+
+  .materialsGrid {
+    grid-template-columns: 1fr;
+    gap: 3.6rem;
+  }
+
+  .materialsIntro {
+    position: static;
+  }
+
+  .materialsTitle {
+    margin-top: 2.2rem;
+    font-size: calc((100vw - 3.2rem) / 10.5);
+    line-height: 0.9;
+  }
+
+  .materialsText {
+    margin-top: 2.4rem;
+    font-size: 1.55rem;
+  }
+
+  .implantGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .implant {
+    padding: 1.4rem 1.4rem 2.2rem;
+  }
+
+  .implantMedia {
+    aspect-ratio: 1.35;
+  }
+
+  .implant h3 {
+    font-size: 2.2rem;
+  }
+
+  .closing {
+    padding: 0 1.6rem 6rem;
+  }
+
+  .closingCard {
+    padding: 4.2rem 2.4rem;
+    border-radius: 1.4rem;
+  }
+
+  .quote {
+    margin-top: 3.2rem;
+    font-size: 2.7rem;
+    line-height: 1.14;
+  }
+
+  .closingFoot {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    margin-top: 4rem;
+    padding-top: 3rem;
+  }
+
+  .closingFoot h2 {
+    font-size: 2.8rem;
+  }
+
+  .closingFoot p {
+    margin-top: 1.4rem;
+    font-size: 1.5rem;
+  }
+
+  .closingActions {
+    align-items: flex-start;
+    gap: 1.8rem;
+  }
+}

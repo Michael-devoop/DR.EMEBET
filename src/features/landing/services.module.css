@@ -1,0 +1,244 @@
+.services {
+  position: relative;
+  padding-top: 6rem;
+}
+
+.pin {
+  position: sticky;
+  top: var(--pin-top, 0px);
+  padding-top: 3rem;
+  overflow: hidden;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 3rem;
+  text-align: center;
+}
+
+.title {
+  max-width: 112rem;
+  margin-top: 3.6rem;
+  font-size: 8rem;
+  font-weight: 400;
+  line-height: 0.75;
+  letter-spacing: -0.05em;
+}
+
+.band {
+  margin-top: 4.4rem;
+  padding: 5rem 0;
+  background: var(--light) url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193617/dremebet/img/bg-white-services.png") center / cover
+    no-repeat;
+}
+
+.track {
+  display: flex;
+  gap: 5.5rem;
+  width: max-content;
+  padding: 0 3.5rem;
+  list-style: none;
+  will-change: transform;
+}
+
+.track > li {
+  flex: 0 0 auto;
+}
+
+.service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 53.9rem;
+  min-height: 57.6rem;
+  padding: 1.3rem 1.3rem 3.2rem;
+  border-radius: 3rem;
+  background: var(--white);
+  text-align: center;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.service:hover {
+  transform: translateY(-0.8rem);
+  box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.06);
+}
+
+.media {
+  position: relative;
+  width: 100%;
+}
+
+.photo {
+  width: 100%;
+  height: auto;
+  border-radius: 2rem;
+}
+
+.icon {
+  position: absolute;
+  top: 15.3rem;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 9.2rem;
+  height: 9.2rem;
+  border-radius: 1rem;
+  background: var(--ink);
+  transform: translateX(-50%);
+}
+
+.icon img {
+  width: 5.4rem;
+  height: auto;
+}
+
+.icon img[src*="Endodontics"] {
+  width: 6.5rem;
+}
+
+.icon img[src*="Orthodontics"] {
+  width: 100%;
+}
+
+.name {
+  margin-top: 3rem;
+  font-size: 4.4rem;
+  font-weight: 400;
+}
+
+.text {
+  max-width: 44rem;
+  margin-top: 1.8rem;
+  font-size: 2.8rem;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #8a8a8a;
+}
+
+.tags {
+  display: flex;
+  gap: 1.6rem;
+  margin-top: auto;
+  padding-top: 3.6rem;
+}
+
+.tag {
+  display: grid;
+  place-items: center;
+  min-width: 19.5rem;
+  height: 6.9rem;
+  padding: 0 3rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 0.6rem;
+  font-size: 2.8rem;
+  white-space: nowrap;
+}
+
+/* ---------- mobile ---------- */
+
+@media (max-width: 1023px) {
+  .services {
+    padding-top: 2rem;
+  }
+
+  .pin {
+    position: static;
+    padding-top: 0;
+  }
+
+  .services[data-pinned="true"] .pin {
+    position: sticky;
+    padding-top: 2rem;
+  }
+
+  .services[data-pinned="true"] .band {
+    overflow: hidden;
+    scroll-snap-type: none;
+  }
+
+  .head {
+    padding: 0 1.6rem;
+  }
+
+  .title {
+    margin-top: 2.4rem;
+    font-size: clamp(3.6rem, 10vw, 6rem);
+    line-height: 0.85;
+  }
+
+  .band {
+    margin-top: 4rem;
+    padding: 3.2rem 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .band::-webkit-scrollbar {
+    display: none;
+  }
+
+  .track {
+    gap: 1.2rem;
+    padding: 0 1.6rem;
+  }
+
+  .service {
+    width: min(85vw, 42rem);
+    min-height: 0;
+    scroll-snap-align: center;
+    border-radius: 2rem;
+    padding: 1rem 1rem 2.4rem;
+  }
+
+  .service:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .photo {
+    border-radius: 1.4rem;
+  }
+
+  .icon {
+    top: 58%;
+    width: 6.4rem;
+    height: 6.4rem;
+    border-radius: 0.8rem;
+  }
+
+  .icon img {
+    width: 3.8rem;
+  }
+
+  .icon img[src*="Endodontics"] {
+    width: 4.6rem;
+  }
+
+  .name {
+    margin-top: 2rem;
+    font-size: 2.8rem;
+  }
+
+  .text {
+    margin-top: 1rem;
+    font-size: 1.8rem;
+  }
+
+  .tags {
+    gap: 1rem;
+    padding-top: 2.4rem;
+  }
+
+  .tag {
+    min-width: 0;
+    height: 4.8rem;
+    padding: 0 1.8rem;
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,193 @@
+/* layer that carries the player from the hero card to the About column */
+.flight {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  overflow: hidden;
+  will-change: transform, width, height;
+}
+
+.player {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: inherit;
+  background: #111;
+  cursor: pointer;
+  font-size: 3.46px; /* the player overwrites this with 1% of its own width */
+}
+
+.video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* soft shade, stronger while paused */
+.player::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.18);
+  transition: background-color 0.4s ease;
+  pointer-events: none;
+}
+
+.paused::before {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.frame {
+  position: absolute;
+  inset: 3.8% 2.6%;
+  z-index: 2;
+  border: max(1.5px, 0.24em) solid rgba(255, 255, 255, 0.9);
+  border-radius: 2.2em;
+  pointer-events: none;
+}
+
+.toggle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 13em;
+  height: 13em;
+  color: var(--white);
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.9);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.toggle svg {
+  width: 100%;
+  height: 100%;
+}
+
+.paused .toggle,
+.player:hover .toggle {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* ---------- docked controls ---------- */
+
+.bar {
+  position: absolute;
+  left: 5%;
+  right: 5%;
+  bottom: 8%;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  padding: 1rem 1.8rem 1rem 1rem;
+  border-radius: 1.2rem;
+  background: rgba(0, 0, 0, 0.45);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--white);
+  cursor: default;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(1rem);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    visibility 0.3s;
+}
+
+.docked:hover .bar,
+.docked.paused .bar,
+.docked:focus-within .bar {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.barBtn {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 0.8rem;
+  transition: background-color 0.2s ease;
+}
+
+.barBtn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.barBtn svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.range {
+  -webkit-appearance: none;
+  appearance: none;
+  flex: 1;
+  height: 0.5rem;
+  border-radius: 1rem;
+  background: linear-gradient(
+    to right,
+    var(--white) var(--p, 0%),
+    rgba(255, 255, 255, 0.3) var(--p, 0%)
+  );
+  cursor: pointer;
+}
+
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--white);
+  transition: transform 0.2s ease;
+}
+
+.range::-moz-range-thumb {
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--white);
+}
+
+.range:hover::-webkit-slider-thumb {
+  transform: scale(1.2);
+}
+
+.time {
+  flex-shrink: 0;
+  font-size: 1.6rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+
+@media (max-width: 1023px) {
+  .bar {
+    gap: 1rem;
+    padding: 0.6rem 1.2rem 0.6rem 0.6rem;
+  }
+
+  .time {
+    font-size: 1.3rem;
+  }
+
+  .frame {
+    inset: 3% 2.5%;
+    border-width: 1.5px;
+    border-radius: 1rem;
+  }
+}

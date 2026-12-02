@@ -1,0 +1,162 @@
+.fab {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  .fab {
+    position: fixed;
+    right: 1.6rem;
+    bottom: calc(1.6rem + env(safe-area-inset-bottom, 0px));
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .btn,
+  .item {
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--white);
+  }
+
+  .btn {
+    width: 5.6rem;
+    height: 5.6rem;
+    background: var(--ink);
+    box-shadow: 0 0.6rem 2rem rgba(0, 0, 0, 0.25);
+  }
+
+  .btn svg {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+
+  .phone {
+    position: relative;
+  }
+
+  .phone svg {
+    animation: phone-ring 3s ease-in-out infinite;
+  }
+
+  .phone::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: var(--ink);
+    z-index: -1;
+    animation: phone-wave 3s ease-out infinite;
+  }
+
+  @keyframes phone-ring {
+    0%,
+    60%,
+    100% {
+      transform: rotate(0);
+    }
+    64% {
+      transform: rotate(-18deg);
+    }
+    68% {
+      transform: rotate(16deg);
+    }
+    72% {
+      transform: rotate(-14deg);
+    }
+    76% {
+      transform: rotate(12deg);
+    }
+    80% {
+      transform: rotate(-8deg);
+    }
+    84% {
+      transform: rotate(0);
+    }
+  }
+
+  @keyframes phone-wave {
+    0%,
+    55% {
+      transform: scale(1);
+      opacity: 0;
+    }
+    60% {
+      opacity: 0.35;
+    }
+    100% {
+      transform: scale(1.6);
+      opacity: 0;
+    }
+  }
+
+  .iconClose,
+  .fab[data-open] .iconOpen {
+    display: none;
+  }
+
+  .fab[data-open] .iconClose {
+    display: block;
+  }
+
+  .menu {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    list-style: none;
+  }
+
+  .item {
+    width: 4.8rem;
+    height: 4.8rem;
+    box-shadow: 0 0.4rem 1.4rem rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(1.6rem) scale(0.6);
+    transition:
+      opacity 0.25s ease,
+      transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1),
+      visibility 0.3s;
+  }
+
+  .item svg {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+
+  .telegram {
+    background: #29a9eb;
+  }
+
+  .viber {
+    background: #7360f2;
+  }
+
+  .whatsapp {
+    background: #25d366;
+  }
+
+  .fab[data-open] .item {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .fab[data-open] li:nth-child(2) .item {
+    transition-delay: 0.05s;
+  }
+
+  .fab[data-open] li:nth-child(1) .item {
+    transition-delay: 0.1s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phone svg,
+  .phone::before {
+    animation: none;
+  }
+}

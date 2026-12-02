@@ -1,0 +1,215 @@
+.compare {
+  padding: 16rem 3.3rem 0 3.2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.2rem;
+}
+
+.card {
+  position: relative;
+  min-height: 69.9rem;
+  padding: 7.4rem 5.2rem 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.title {
+  max-width: 66rem;
+  margin-top: 3.6rem;
+  font-size: 8rem;
+  font-weight: 400;
+  line-height: 0.75;
+  letter-spacing: -0.05em;
+}
+
+.text {
+  max-width: 73rem;
+  margin-top: 7.4rem;
+  font-size: 3rem;
+  line-height: 0.95;
+  color: var(--gray);
+}
+
+.teeth {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+/* ---------- slider ---------- */
+
+.ba {
+  display: block;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.baInner {
+  position: relative;
+  height: 100%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.before {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+}
+
+.line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--pos);
+  width: 0.6rem;
+  background: var(--white);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--ink);
+  transform: translate(-50%, -50%);
+  transition: transform 0.25s ease;
+}
+
+.handle svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.ba:hover .handle,
+.dragging .handle {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.tag {
+  position: absolute;
+  bottom: 2rem;
+  display: flex;
+  align-items: center;
+  height: 4rem;
+  padding: 0 2.8rem;
+  border-radius: 0.8rem;
+  font-size: 2rem;
+  pointer-events: none;
+}
+
+.tagBefore {
+  left: 2rem;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.tagAfter {
+  right: 2rem;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  appearance: none;
+}
+
+.range::-webkit-slider-thumb {
+  appearance: none;
+  width: 6rem;
+  height: 100vh;
+}
+
+.baInner:has(.range:focus-visible) .handle {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* ---------- mobile ---------- */
+
+@media (max-width: 1023px) {
+  .compare {
+    padding: 8rem 1.6rem 0;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+
+  .card {
+    min-height: 0;
+    padding: 3.2rem 2rem 14rem;
+  }
+
+  .title {
+    margin-top: 2.4rem;
+    font-size: clamp(3.6rem, 10vw, 6rem);
+    line-height: 0.85;
+  }
+
+  .text {
+    margin-top: 2.4rem;
+    font-size: 2rem;
+  }
+
+  .ba {
+    aspect-ratio: 4 / 3;
+  }
+
+  .tag {
+    bottom: 1.2rem;
+    height: 3.4rem;
+    padding: 0 1.6rem;
+    font-size: 1.6rem;
+  }
+
+  .tagBefore {
+    left: 1.2rem;
+  }
+
+  .tagAfter {
+    right: 1.2rem;
+  }
+
+  .handle {
+    width: 4.6rem;
+    height: 4.6rem;
+  }
+
+  .handle svg {
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+}

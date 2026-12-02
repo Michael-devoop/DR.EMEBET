@@ -1,0 +1,49 @@
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin: -0.6rem 0 0 -0.6rem;
+  border-radius: 999px;
+  background: var(--white);
+  mix-blend-mode: difference;
+  pointer-events: none;
+  opacity: 0;
+  transition:
+    width 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
+    height 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
+    margin 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
+    background-color 0.25s ease,
+    opacity 0.25s ease;
+}
+.cursor[data-visible="true"] {
+  opacity: 1;
+}
+.cursor[data-labelled="true"] {
+  width: 8.4rem;
+  height: 8.4rem;
+  margin: -4.2rem 0 0 -4.2rem;
+  background: var(--ink);
+  mix-blend-mode: normal;
+}
+.cursorLabel {
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--white);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.cursor[data-labelled="true"] .cursorLabel {
+  opacity: 1;
+}
+
+@media (pointer: coarse) {
+  .cursor {
+    display: none;
+  }
+}

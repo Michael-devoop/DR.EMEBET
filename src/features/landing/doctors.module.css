@@ -1,0 +1,271 @@
+.doctors {
+  position: relative;
+  z-index: 2;
+  padding: 19rem 6.1rem 20.5rem;
+  border-radius: 3rem;
+  background: #050505 url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193616/dremebet/img/bg-black-doctors.png") center top / cover
+    no-repeat;
+  color: var(--white);
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 6rem;
+  margin: 0 1.8rem 0 -3.5rem;
+}
+
+.head > div {
+  flex: 1 1 0;
+}
+
+.title {
+  max-width: 100rem;
+  margin-top: 3.4rem;
+  font-size: 8rem;
+  font-weight: 400;
+  line-height: 0.72;
+  letter-spacing: -0.06em;
+}
+
+.text {
+  flex: 0 0 54rem;
+  margin-top: 8.4rem;
+  font-size: 3rem;
+  line-height: 0.95;
+  color: var(--gray);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10rem 9.9rem;
+  margin-top: 9.6rem;
+  list-style: none;
+}
+
+.doctor {
+  min-width: 0;
+}
+
+.media {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 2rem;
+  overflow: hidden;
+}
+
+.media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: #2b2b2b;
+  mix-blend-mode: lighten;
+  pointer-events: none;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.doctor:hover .photo {
+  transform: scale(1.04);
+}
+
+.badge,
+.name {
+  position: absolute;
+  left: 2.4rem;
+  display: flex;
+  align-items: center;
+  height: 7rem;
+  padding: 0 3rem;
+  border-radius: 0.8rem;
+  font-size: 3rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.badge {
+  top: 2.6rem;
+  z-index: 2;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.name {
+  bottom: 2.6rem;
+  z-index: 2;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.call,
+.spec {
+  position: absolute;
+  right: 2.4rem;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 7rem;
+  height: 7rem;
+  border-radius: 0.8rem;
+}
+
+.call {
+  top: 2.6rem;
+  background: var(--white);
+  color: var(--ink);
+  transition: transform 0.25s ease;
+}
+
+.call svg {
+  width: 2.8rem;
+  height: 2.8rem;
+}
+
+.call:hover {
+  transform: scale(1.08);
+}
+
+.spec {
+  bottom: 2.6rem;
+  background: var(--ink);
+}
+
+.spec img {
+  width: 4.2rem;
+  height: auto;
+}
+
+.spec img[src*="Endodontics"] {
+  width: 5rem;
+}
+
+.spec img[src*="Orthodontics"] {
+  width: 100%;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  row-gap: 1.4rem;
+  min-height: 14.5rem;
+  margin-top: 3.5rem;
+  padding: 2.8rem 2.4rem;
+  border-radius: 1.6rem;
+  background: rgba(255, 255, 255, 0.05);
+  font-size: 3rem;
+  font-weight: 300;
+  list-style: none;
+}
+
+.facts li {
+  display: flex;
+  align-items: center;
+}
+
+.facts li + li::before {
+  content: "";
+  width: 1px;
+  height: 1em;
+  margin: 0 1.2rem;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* ---------- mobile ---------- */
+
+@media (max-width: 1023px) {
+  .doctors {
+    margin-top: 6rem;
+    padding: 6rem 1.6rem 8rem;
+    border-radius: 2rem;
+  }
+
+  .head {
+    flex-direction: column;
+    gap: 2.4rem;
+    margin: 0;
+  }
+
+  .head > div {
+    flex: none;
+  }
+
+  .title {
+    margin-top: 2.4rem;
+    font-size: clamp(3.6rem, 10vw, 6rem);
+    line-height: 0.85;
+  }
+
+  .text {
+    flex: none;
+    margin-top: 0;
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    margin-top: 4rem;
+  }
+
+  .badge,
+  .name {
+    left: 1.4rem;
+    height: 4.6rem;
+    padding: 0 1.8rem;
+    font-size: 2rem;
+  }
+
+  .badge {
+    top: 1.4rem;
+  }
+
+  .name {
+    bottom: 1.4rem;
+  }
+
+  .call,
+  .spec {
+    right: 1.4rem;
+    width: 4.6rem;
+    height: 4.6rem;
+  }
+
+  .call {
+    top: 1.4rem;
+  }
+
+  .spec {
+    bottom: 1.4rem;
+  }
+
+  .call svg {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .spec img {
+    width: 2.8rem;
+  }
+
+  .spec img[src*="Endodontics"] {
+    width: 3.4rem;
+  }
+
+  .facts {
+    min-height: 0;
+    margin-top: 1.2rem;
+    padding: 1.8rem;
+    font-size: 2rem;
+    row-gap: 1rem;
+  }
+}
