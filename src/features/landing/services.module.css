@@ -23,8 +23,8 @@
   margin-top: 3.6rem;
   font-size: 8rem;
   font-weight: 400;
-  line-height: 0.75;
-  letter-spacing: -0.05em;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
 }
 
 .band {
@@ -36,6 +36,7 @@
 
 .track {
   display: flex;
+  align-items: stretch;
   gap: 5.5rem;
   width: max-content;
   padding: 0 3.5rem;
@@ -44,7 +45,14 @@
 }
 
 .track > li {
+  display: flex;
   flex: 0 0 auto;
+  width: 53.9rem;
+}
+
+.cardLink {
+  display: flex;
+  width: 100%;
 }
 
 .service {
@@ -52,7 +60,8 @@
   flex-direction: column;
   align-items: center;
   flex-shrink: 0;
-  width: 53.9rem;
+  width: 100%;
+  height: 100%;
   min-height: 57.6rem;
   padding: 1.3rem 1.3rem 3.2rem;
   border-radius: 3rem;
@@ -89,6 +98,7 @@
   height: 9.2rem;
   border-radius: 1rem;
   background: var(--ink);
+  box-shadow: 0 0 0 0.35rem var(--accent);
   transform: translateX(-50%);
 }
 
@@ -116,7 +126,7 @@
   margin-top: 1.8rem;
   font-size: 2.8rem;
   font-weight: 400;
-  line-height: 1.15;
+  line-height: 1.42;
   color: #8a8a8a;
 }
 
@@ -137,6 +147,16 @@
   border-radius: 0.6rem;
   font-size: 2.8rem;
   white-space: nowrap;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.service:hover .tag {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 /* ---------- mobile ---------- */
@@ -168,7 +188,7 @@
   .title {
     margin-top: 2.4rem;
     font-size: clamp(3.6rem, 10vw, 6rem);
-    line-height: 0.85;
+    line-height: 1.02;
   }
 
   .band {
@@ -188,8 +208,13 @@
     padding: 0 1.6rem;
   }
 
-  .service {
+  .track > li {
     width: min(85vw, 42rem);
+  }
+
+  .service {
+    width: 100%;
+    height: 100%;
     min-height: 0;
     scroll-snap-align: center;
     border-radius: 2rem;

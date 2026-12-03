@@ -1,24 +1,10 @@
-import { Instrument_Serif, Montserrat, Plaster } from "next/font/google";
+import localFont from "next/font/local";
 
-export const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["200", "300", "400", "500", "600", "700"],
-  style: ["normal", "italic"],
-  variable: "--font-montserrat",
+export const chillax = localFont({
+  src: "../../public/Chillax_Complete/Fonts/TTF/Chillax-Variable.ttf",
+  weight: "200 700",
+  style: "normal",
+  variable: "--font-chillax",
   display: "swap",
-});
-
-export const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-  variable: "--font-instrument-serif",
-  display: "swap",
-});
-
-export const plaster = Plaster({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-plaster",
-  display: "swap",
+  fallback: ["ui-sans-serif", "system-ui", "sans-serif"],
 });

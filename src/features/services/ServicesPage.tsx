@@ -74,7 +74,7 @@ export function ServicesPage() {
               it out, not in isolation.
             </RevealP>
             <Reveal className={styles.heroActions} delay={0.2}>
-              <ActionLink href="/#contact" icon={<ArrowUpRightIcon />} size="lg">
+              <ActionLink href="/contact" icon={<ArrowUpRightIcon />} size="lg">
                 Book a visit
               </ActionLink>
               <a className={styles.call} href="tel:+251116181357">
@@ -191,7 +191,7 @@ export function ServicesPage() {
               Not sure which department you need? Start with a general
               examination and our team will guide you to the right specialist.
             </p>
-            <ActionLink href="/#contact" icon={<ArrowUpRightIcon />}>
+            <ActionLink href="/contact" icon={<ArrowUpRightIcon />}>
               Ask the clinic
             </ActionLink>
           </Reveal>
@@ -207,7 +207,7 @@ export function ServicesPage() {
               team will guide you.
             </p>
             <div className={styles.ctaActions}>
-              <ActionLink href="/#contact" icon={<ArrowUpRightIcon />} size="lg">
+              <ActionLink href="/contact" icon={<ArrowUpRightIcon />} size="lg">
                 Book a visit
               </ActionLink>
               <a className={styles.ctaCall} href="tel:+251116181357">

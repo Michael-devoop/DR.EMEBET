@@ -91,7 +91,7 @@ export function TechnologyPage() {
               {HERO.lead}
             </RevealP>
             <Reveal className={styles.heroActions} delay={0.2}>
-              <ActionLink href="/#contact" icon={<ArrowUpRightIcon />} size="lg">
+              <ActionLink href="/contact" icon={<ArrowUpRightIcon />} size="lg">
                 Book a visit
               </ActionLink>
               <a className={styles.call} href="tel:+251116181357">
@@ -198,8 +198,6 @@ export function TechnologyPage() {
               <SectionLabel index="04">Inside the system</SectionLabel>
               <RevealH2 className={styles.systemsTitle}>
                 Advanced tools.
-                <br />
-                <em>Clinical judgment.</em>
               </RevealH2>
             </div>
             <RevealP className={styles.systemsLead} delay={0.1}>
@@ -288,7 +286,7 @@ export function TechnologyPage() {
               </div>
               <div className={styles.closingActions}>
                 <ActionLink
-                  href="/#contact"
+                  href="/contact"
                   icon={<ArrowUpRightIcon />}
                   size="lg"
                   className={styles.book}

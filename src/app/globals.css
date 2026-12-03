@@ -26,12 +26,15 @@ ol {
   --gray: #9a9a9a;
   --gray-dark: #4d4d4d;
   --light: #f2f2f2;
+  --accent: #ffc300;
+  --accent-ink: #000;
+  --accent-soft: rgba(255, 195, 0, 0.16);
 
-  --font-main: var(--font-montserrat), Montserrat, sans-serif;
-  --font-accent: var(--font-plaster), Plaster, Georgia, serif;
-  --font-display: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
+  --font-main: var(--font-chillax), "Chillax", ui-sans-serif, system-ui, sans-serif;
+  --font-accent: var(--font-chillax), "Chillax", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-chillax), "Chillax", ui-sans-serif, system-ui, sans-serif;
 
-  --tracking: -0.04em;
+  --tracking: 0;
   --radius: 2rem;
   --radius-sm: 1rem;
   --header-h: 0px;
@@ -60,7 +63,7 @@ body {
   font-family: var(--font-main);
   font-size: 1.6rem;
   letter-spacing: var(--tracking);
-  line-height: 1;
+  line-height: 1.2;
   color: var(--ink);
   background: var(--white);
   overflow-x: hidden;
@@ -85,8 +88,8 @@ button {
 }
 
 ::selection {
-  background: var(--ink);
-  color: var(--white);
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 /* ---------- accessibility ---------- */
@@ -102,6 +105,7 @@ button {
 :focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--accent);
 }
 
 /* ---------- scroll reveal ---------- */
@@ -166,10 +170,13 @@ button {
   font-size: 2rem;
   font-weight: 500;
   white-space: nowrap;
-  transition: background-color 0.25s ease;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
 }
 .btn:hover {
-  background: var(--black);
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 .btnIcon {
@@ -178,15 +185,20 @@ button {
   width: 3.6rem;
   height: 3.6rem;
   border-radius: 0.6rem;
-  background: var(--white);
-  color: var(--ink);
-  transition: transform 0.25s ease;
+  background: var(--accent);
+  color: var(--accent-ink);
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease;
 }
 .btnIcon svg {
   width: 1.6rem;
   height: 1.6rem;
 }
 .btn:hover .btnIcon {
+  background: var(--accent-ink);
+  color: var(--accent);
   transform: rotate(45deg);
 }
 
@@ -220,8 +232,17 @@ button {
   text-transform: uppercase;
   color: var(--gray-dark);
 }
+.sectionLabel::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 3.2rem;
+  height: 0.25rem;
+  border-radius: 999px;
+  background: var(--accent);
+}
 .sectionLabelSep {
   font-size: 0.8em;
+  color: var(--accent);
 }
 .sectionLabelLight {
   color: #8a8a8a;

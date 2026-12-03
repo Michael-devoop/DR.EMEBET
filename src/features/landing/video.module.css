@@ -141,7 +141,7 @@
   border-radius: 1rem;
   background: linear-gradient(
     to right,
-    var(--white) var(--p, 0%),
+    var(--accent) var(--p, 0%),
     rgba(255, 255, 255, 0.3) var(--p, 0%)
   );
   cursor: pointer;

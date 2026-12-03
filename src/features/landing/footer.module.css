@@ -58,7 +58,8 @@
 
 .social:hover {
   transform: translateY(-0.4rem);
-  background: var(--ink);
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 .cols {
@@ -88,7 +89,11 @@
 }
 
 .col:not(.contacts) a:hover {
-  color: #8a8a8a;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.16em;
 }
 
 .contacts ul {
@@ -101,7 +106,11 @@
 }
 
 .contacts a:hover {
-  opacity: 0.6;
+  opacity: 1;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.16em;
 }
 
 .mail {
@@ -117,7 +126,8 @@
 }
 
 .mark {
-  height: calc(34.7rem * 0.67);
+  --word-size: 13.5vw;
+  height: calc(var(--word-size) * 0.67);
   margin: 3.2rem -3rem 0;
   overflow: hidden;
 }
@@ -129,12 +139,12 @@
 
 .word {
   display: block;
-  margin-top: calc(34.7rem * -0.185);
-  margin-left: calc(1.3rem - 34.7rem * 0.05);
+  margin-top: calc(var(--word-size) * -0.185);
   font-family: var(--font-accent);
-  font-size: 34.7rem;
+  font-size: var(--word-size);
   line-height: 1;
   letter-spacing: 0;
+  text-align: center;
   text-transform: uppercase;
   white-space: nowrap;
   color: var(--ink);
@@ -220,13 +230,7 @@
   }
 
   .mark {
-    height: calc((100vw - 3.2rem) / 5.2 * 0.67);
+    --word-size: calc((100vw - 3.2rem) / 6.5);
     margin: 2.4rem 0 0;
-  }
-
-  .word {
-    font-size: calc((100vw - 3.2rem) / 5.2);
-    margin-top: calc((100vw - 3.2rem) / 5.2 * -0.185);
-    margin-left: calc((100vw - 3.2rem) / 5.2 * -0.05);
   }
 }

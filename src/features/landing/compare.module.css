@@ -21,16 +21,16 @@
   margin-top: 3.6rem;
   font-size: 8rem;
   font-weight: 400;
-  line-height: 0.75;
+  line-height: 0.95;
   letter-spacing: -0.05em;
 }
 
 .text {
-  max-width: 73rem;
-  margin-top: 7.4rem;
-  font-size: 3rem;
-  line-height: 0.95;
-  color: var(--gray);
+  max-width: 62rem;
+  margin-top: 3.6rem;
+  font-size: 2.2rem;
+  line-height: 1.5;
+  color: var(--gray-dark);
 }
 
 .teeth {
@@ -130,8 +130,8 @@
 
 .tagAfter {
   right: 2rem;
-  background: var(--ink);
-  color: var(--white);
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 .range {
@@ -152,8 +152,9 @@
 }
 
 .baInner:has(.range:focus-visible) .handle {
-  outline: 3px solid var(--ink);
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
+  box-shadow: 0 0 0 2px var(--ink);
 }
 
 /* ---------- mobile ---------- */
@@ -175,13 +176,14 @@
 
   .title {
     margin-top: 2.4rem;
-    font-size: clamp(3.6rem, 10vw, 6rem);
-    line-height: 0.85;
+    font-size: clamp(3.8rem, 11vw, 6rem);
+    line-height: 1;
   }
 
   .text {
     margin-top: 2.4rem;
-    font-size: 2rem;
+    font-size: 1.9rem;
+    line-height: 1.5;
   }
 
   .ba {

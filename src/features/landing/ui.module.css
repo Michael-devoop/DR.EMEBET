@@ -27,14 +27,14 @@
   width: 8.4rem;
   height: 8.4rem;
   margin: -4.2rem 0 0 -4.2rem;
-  background: var(--ink);
+  background: var(--accent);
   mix-blend-mode: normal;
 }
 .cursorLabel {
   font-size: 1.4rem;
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  color: var(--white);
+  color: var(--accent-ink);
   opacity: 0;
   transition: opacity 0.2s ease;
 }

@@ -23,17 +23,26 @@
   top: -0.2rem;
   left: 8.2rem;
   font-family: var(--font-display);
-  font-size: 32rem;
+  font-size: 28rem;
   line-height: 1;
-  letter-spacing: 0;
+  letter-spacing: -0.03em;
+  word-spacing: -0.1em;
   text-transform: uppercase;
   white-space: nowrap;
   pointer-events: none;
   user-select: none;
 }
 
+.logo::after {
+  content: ".";
+  margin-left: 0.02em;
+  color: var(--accent);
+}
+
 .logoGap {
   color: var(--ink);
+  opacity: 0;
+  animation: wordmarkIn 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.55s forwards;
 }
 
 .logoDark {
@@ -60,8 +69,8 @@
   z-index: 1;
   font-size: 7.6rem;
   font-weight: 400;
-  line-height: 0.8;
-  letter-spacing: -0.05em;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
 }
 
 .titleLine {
@@ -75,6 +84,12 @@
 .title em {
   font-weight: 300;
   letter-spacing: -0.06em;
+  border-bottom: 0.09em solid var(--accent);
+  padding-bottom: 0.04em;
+}
+
+.tail {
+  color: var(--accent);
 }
 
 .tooth {
@@ -108,7 +123,7 @@
   margin-top: -0.4rem;
   font-size: 4.2rem;
   font-weight: 400;
-  line-height: 0.95;
+  line-height: 1.2;
 }
 
 .video {
@@ -122,7 +137,7 @@
   max-width: 75rem;
   font-size: 3rem;
   font-weight: 400;
-  line-height: 0.95;
+  line-height: 1.35;
   color: var(--gray);
 }
 
@@ -159,7 +174,7 @@
 
   .title {
     font-size: calc((100vw - 3.2rem) / 10.4);
-    line-height: 0.8;
+    line-height: 1.02;
     text-align: center;
   }
 
@@ -181,9 +196,10 @@
     height: 1.11em;
     margin: calc(0.6rem - 0.185em) 0 0;
     font-family: var(--font-display);
-    font-size: calc((100vw - 3.2rem) / 7.15);
+    font-size: calc((100vw - 3.2rem) / 5.6);
     line-height: 1;
-    letter-spacing: 0;
+    letter-spacing: -0.03em;
+    word-spacing: -0.1em;
     text-transform: uppercase;
     white-space: nowrap;
     text-align: center;
@@ -191,6 +207,15 @@
     -webkit-text-stroke: 1.5px var(--ink);
     user-select: none;
     pointer-events: none;
+    opacity: 0;
+    animation: wordmarkIn 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.55s forwards;
+  }
+
+  .logoMobile::after {
+    content: ".";
+    margin-left: 0.02em;
+    color: var(--accent);
+    -webkit-text-stroke: 0;
   }
 
   .cardDark {
@@ -208,7 +233,7 @@
     max-width: none;
     margin-top: 0;
     font-size: calc((100vw - 3.2rem) / 15.4);
-    line-height: 0.85;
+    line-height: 1.18;
   }
 
   .video {
@@ -219,7 +244,7 @@
 
   .text {
     font-size: calc((100vw - 3.2rem) / 26.5);
-    line-height: 0.95;
+    line-height: 1.35;
   }
 
   .scroll {
@@ -230,7 +255,9 @@
     width: 4.4rem;
     height: 4.4rem;
     margin: 1.2rem auto 0;
-    color: var(--ink);
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--accent-ink);
     animation: scrollHint 1.6s ease-in-out infinite;
   }
 
@@ -251,8 +278,26 @@
   }
 }
 
+@keyframes wordmarkIn {
+  from {
+    opacity: 0;
+    transform: translateY(2.4rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .scroll {
     animation: none;
+  }
+
+  .logoGap,
+  .logoMobile {
+    animation: none;
+    opacity: 1;
   }
 }

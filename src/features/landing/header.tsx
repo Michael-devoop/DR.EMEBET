@@ -50,7 +50,7 @@ export function Header() {
             <PinIcon />
           </a>
           <ActionLink
-            href={resolveHref("#contact")}
+            href="/contact"
             className={styles.desktopCta}
             icon={<ArrowUpRightIcon />}
           >

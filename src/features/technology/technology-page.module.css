@@ -16,7 +16,7 @@
 }
 
 .heroAside {
-  font-size: 1.5rem;
+  font-size: 1.7rem;
   font-weight: 400;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -45,10 +45,10 @@
 }
 
 .lead {
-  max-width: 78rem;
-  font-size: 2.6rem;
+  max-width: 84rem;
+  font-size: 3rem;
   font-weight: 300;
-  line-height: 1.38;
+  line-height: 1.4;
   color: var(--gray-dark);
 }
 
@@ -64,14 +64,14 @@
   align-items: center;
   gap: 1rem;
   padding-left: 0.4rem;
-  font-size: 1.6rem;
+  font-size: 2rem;
   color: var(--gray-dark);
   transition: color 0.25s ease;
 }
 
 .call svg {
-  width: 1.8rem;
-  height: 1.8rem;
+  width: 2rem;
+  height: 2rem;
 }
 
 .call:hover {
@@ -115,12 +115,12 @@
 }
 
 .statLabel {
-  max-width: 24rem;
+  max-width: 28rem;
   margin-top: 1.5rem;
-  font-size: 1.5rem;
+  font-size: 1.95rem;
   font-weight: 300;
-  line-height: 1.35;
-  color: #9a9a9a;
+  line-height: 1.38;
+  color: #b5b5b5;
 }
 
 /* ---------- ecosystem ---------- */
@@ -152,21 +152,22 @@
 .ecosystemBody {
   display: flex;
   flex-direction: column;
-  gap: 2.4rem;
-  max-width: 78rem;
+  gap: 2.6rem;
+  max-width: 82rem;
   margin-top: 4.6rem;
 }
 
 .ecosystemBody p {
-  font-size: 2rem;
+  font-size: 2.45rem;
   font-weight: 300;
-  line-height: 1.55;
+  line-height: 1.54;
   color: var(--gray-dark);
 }
 
 .ecosystemBody p:first-child {
-  font-size: 2.35rem;
+  font-size: 2.85rem;
   color: var(--ink);
+  line-height: 1.44;
 }
 
 .ecosystemMedia {
@@ -213,7 +214,7 @@
 
 .chainHead {
   display: grid;
-  grid-template-columns: 1fr 44rem;
+  grid-template-columns: 1fr 48rem;
   gap: 6rem;
   align-items: end;
 }
@@ -233,10 +234,10 @@
 
 .chainLead {
   padding-bottom: 0.8rem;
-  font-size: 1.8rem;
+  font-size: 2.3rem;
   font-weight: 300;
   line-height: 1.5;
-  color: #9a9a9a;
+  color: #b5b5b5;
 }
 
 .chainSteps {
@@ -259,24 +260,24 @@
 }
 
 .chainIndex {
-  font-size: 1.3rem;
+  font-size: 1.6rem;
   letter-spacing: 0.14em;
-  color: #7d7d7d;
+  color: #9a9a9a;
 }
 
 .chainStep h3 {
   margin-top: auto;
-  font-size: 3.6rem;
+  font-size: 3.8rem;
   font-weight: 400;
   letter-spacing: -0.045em;
 }
 
 .chainStep p {
   margin-top: 1.8rem;
-  font-size: 1.55rem;
+  font-size: 2.1rem;
   font-weight: 300;
-  line-height: 1.55;
-  color: #a8a8a8;
+  line-height: 1.52;
+  color: #c2c2c2;
 }
 
 /* ---------- systems ---------- */
@@ -287,7 +288,7 @@
 
 .systemsHead {
   display: grid;
-  grid-template-columns: 1fr 44rem;
+  grid-template-columns: 1fr 48rem;
   gap: 6rem;
   align-items: end;
 }
@@ -307,7 +308,7 @@
 
 .systemsLead {
   padding-bottom: 0.8rem;
-  font-size: 2.1rem;
+  font-size: 2.4rem;
   font-weight: 300;
   line-height: 1.5;
   color: #333;
@@ -371,13 +372,13 @@
 }
 
 .systemIndex {
-  font-size: 1.3rem;
+  font-size: 1.6rem;
   letter-spacing: 0.14em;
   color: var(--gray);
 }
 
 .systemLabel {
-  font-size: 1.35rem;
+  font-size: 1.65rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: #333;
@@ -393,16 +394,16 @@
 
 .systemNote {
   margin-top: 1.4rem;
-  font-size: 1.4rem;
-  letter-spacing: 0.13em;
+  font-size: 1.7rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #5a5a5a;
 }
 
 .systemText {
-  max-width: 64rem;
+  max-width: 68rem;
   margin-top: 2.8rem;
-  font-size: 2.15rem;
+  font-size: 2.5rem;
   font-weight: 300;
   line-height: 1.52;
   color: #333;
@@ -417,20 +418,20 @@
 
 .systemFacts li {
   position: relative;
-  padding: 1.5rem 0 1.5rem 2.2rem;
+  padding: 1.6rem 0 1.6rem 2.4rem;
   border-bottom: 1px solid #e5e5e5;
-  font-size: 1.85rem;
+  font-size: 2.2rem;
   font-weight: 300;
-  line-height: 1.45;
+  line-height: 1.48;
   color: #333;
 }
 
 .systemFacts li::before {
   position: absolute;
-  top: 2.15rem;
+  top: 2.55rem;
   left: 0;
-  width: 0.6rem;
-  height: 0.6rem;
+  width: 0.65rem;
+  height: 0.65rem;
   background: var(--ink);
   content: "";
 }
@@ -448,8 +449,8 @@
   gap: 3rem;
   padding-bottom: 1.5rem;
   border-bottom: 1px solid #dedede;
-  font-size: 1.3rem;
-  letter-spacing: 0.13em;
+  font-size: 1.6rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #5a5a5a;
 }
@@ -481,8 +482,8 @@
 }
 
 .imagingItem figcaption {
-  font-size: 1.4rem;
-  letter-spacing: 0.06em;
+  font-size: 1.8rem;
+  letter-spacing: 0.04em;
   color: #333;
 }
 
@@ -519,9 +520,9 @@
 
 .materialsText {
   margin-top: 3.4rem;
-  font-size: 1.75rem;
+  font-size: 2.3rem;
   font-weight: 300;
-  line-height: 1.55;
+  line-height: 1.54;
   color: var(--gray-dark);
 }
 
@@ -559,16 +560,16 @@
 
 .implant h3 {
   margin-top: 2.2rem;
-  font-size: 2.4rem;
+  font-size: 2.6rem;
   font-weight: 400;
   letter-spacing: -0.035em;
 }
 
 .implant p {
   margin-top: 0.9rem;
-  font-size: 1.35rem;
+  font-size: 1.9rem;
   font-weight: 300;
-  line-height: 1.4;
+  line-height: 1.44;
   color: var(--gray-dark);
 }
 
@@ -616,12 +617,12 @@
 }
 
 .closingFoot p {
-  max-width: 66rem;
+  max-width: 72rem;
   margin-top: 2rem;
-  font-size: 1.75rem;
+  font-size: 2.3rem;
   font-weight: 300;
-  line-height: 1.55;
-  color: #a8a8a8;
+  line-height: 1.52;
+  color: #c2c2c2;
 }
 
 .closingActions {
@@ -637,12 +638,13 @@
 }
 
 .book:hover {
-  background: var(--light);
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 .book :global(.btnIcon) {
   background: var(--ink);
-  color: var(--white);
+  color: var(--accent);
 }
 
 .closingCall {
@@ -651,7 +653,7 @@
   gap: 1.1rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.35);
-  font-size: 1.8rem;
+  font-size: 2.05rem;
   transition: border-color 0.25s ease;
 }
 
@@ -661,7 +663,7 @@
 }
 
 .closingCall:hover {
-  border-color: var(--white);
+  border-color: var(--accent);
 }
 
 /* ---------- tablet & mobile ---------- */
@@ -703,7 +705,7 @@
   }
 
   .lead {
-    font-size: 1.65rem;
+    font-size: 2rem;
     line-height: 1.5;
   }
 
@@ -748,7 +750,7 @@
 
   .statLabel {
     margin-top: 1rem;
-    font-size: 1.25rem;
+    font-size: 1.55rem;
   }
 
   .ecosystem {
@@ -773,7 +775,7 @@
 
   .ecosystemBody p,
   .ecosystemBody p:first-child {
-    font-size: 1.55rem;
+    font-size: 1.85rem;
     line-height: 1.55;
   }
 
@@ -806,7 +808,7 @@
   }
 
   .chainLead {
-    font-size: 1.55rem;
+    font-size: 1.8rem;
   }
 
   .chainSteps {
@@ -832,7 +834,7 @@
 
   .chainStep p {
     margin-top: 1.2rem;
-    font-size: 1.45rem;
+    font-size: 1.75rem;
   }
 
   .systems {
@@ -846,7 +848,7 @@
   }
 
   .systemsLead {
-    font-size: 1.7rem;
+    font-size: 1.9rem;
     color: #333;
   }
 
@@ -890,7 +892,7 @@
 
   .systemText {
     margin-top: 2rem;
-    font-size: 1.68rem;
+    font-size: 1.9rem;
   }
 
   .systemFacts {
@@ -898,12 +900,12 @@
   }
 
   .systemFacts li {
-    padding: 1.3rem 0 1.3rem 1.9rem;
-    font-size: 1.55rem;
+    padding: 1.3rem 0 1.3rem 2rem;
+    font-size: 1.8rem;
   }
 
   .systemFacts li::before {
-    top: 1.9rem;
+    top: 2.05rem;
   }
 
   .imaging {
@@ -915,7 +917,11 @@
   }
 
   .imagingHead {
-    font-size: 1.25rem;
+    font-size: 1.45rem;
+  }
+
+  .imagingItem figcaption {
+    font-size: 1.6rem;
   }
 
   .closingCard :global(.sectionLabel) {
@@ -944,7 +950,7 @@
 
   .materialsText {
     margin-top: 2.4rem;
-    font-size: 1.55rem;
+    font-size: 1.85rem;
   }
 
   .implantGrid {
@@ -960,7 +966,11 @@
   }
 
   .implant h3 {
-    font-size: 2.2rem;
+    font-size: 2.3rem;
+  }
+
+  .implant p {
+    font-size: 1.7rem;
   }
 
   .closing {
@@ -991,7 +1001,7 @@
 
   .closingFoot p {
     margin-top: 1.4rem;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
   }
 
   .closingActions {

@@ -94,6 +94,7 @@
 }
 
 .pinActive {
+  background: var(--accent);
   transform: translate(-50%, -50%) scale(1.3);
 }
 
@@ -102,7 +103,7 @@
   position: absolute;
   inset: -0.5rem;
   border-radius: 50%;
-  border: 2px solid var(--ink);
+  border: 2px solid var(--accent);
   animation: pin-pulse 1.8s ease-out infinite;
 }
 
@@ -150,7 +151,8 @@
   width: 5rem;
   height: 5rem;
   border-radius: 0.6rem;
-  background: var(--white);
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 .routeIcon img,

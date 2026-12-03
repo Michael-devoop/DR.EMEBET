@@ -16,7 +16,7 @@
 }
 
 .heroAside {
-  font-size: 1.5rem;
+  font-size: 1.7rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--gray-dark);
@@ -43,10 +43,10 @@
 }
 
 .lead {
-  max-width: 78rem;
-  font-size: 2.5rem;
+  max-width: 84rem;
+  font-size: 2.9rem;
   font-weight: 300;
-  line-height: 1.4;
+  line-height: 1.42;
   color: var(--gray-dark);
 }
 
@@ -63,7 +63,7 @@
   align-items: center;
   gap: 1rem;
   padding-left: 0.4rem;
-  font-size: 1.6rem;
+  font-size: 2rem;
   font-weight: 400;
   color: var(--gray-dark);
   transition: color 0.25s ease;
@@ -71,8 +71,8 @@
 
 .call svg,
 .ctaCall svg {
-  width: 1.8rem;
-  height: 1.8rem;
+  width: 2rem;
+  height: 2rem;
 }
 
 .call:hover,
@@ -106,11 +106,11 @@
 }
 
 .factLabel {
-  max-width: 23rem;
-  font-size: 1.5rem;
+  max-width: 28rem;
+  font-size: 1.95rem;
   font-weight: 300;
-  line-height: 1.3;
-  color: var(--gray);
+  line-height: 1.35;
+  color: var(--gray-dark);
 }
 
 /* ---------- directory ---------- */
@@ -121,7 +121,7 @@
 
 .directoryHead {
   display: grid;
-  grid-template-columns: 1fr 44rem;
+  grid-template-columns: 1fr 48rem;
   gap: 6rem;
   align-items: end;
 }
@@ -136,9 +136,9 @@
 
 .directoryLead {
   padding-bottom: 1rem;
-  font-size: 2.1rem;
+  font-size: 2.4rem;
   font-weight: 300;
-  line-height: 1.45;
+  line-height: 1.48;
   color: var(--gray-dark);
 }
 
@@ -158,7 +158,7 @@
 
 .groupHead {
   display: grid;
-  grid-template-columns: 7rem 1fr 42rem;
+  grid-template-columns: 7rem 1fr 48rem;
   gap: 4rem;
   align-items: start;
   margin-bottom: 3.8rem;
@@ -166,31 +166,31 @@
 
 .groupIndex {
   padding-top: 0.4rem;
-  font-size: 1.4rem;
+  font-size: 1.65rem;
   letter-spacing: 0.14em;
   color: var(--gray);
 }
 
 .groupLabel {
-  font-size: 1.4rem;
+  font-size: 1.65rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--gray);
+  color: var(--gray-dark);
 }
 
 .groupTitle {
   max-width: 60rem;
   margin-top: 1.6rem;
-  font-size: 4rem;
+  font-size: 4.2rem;
   font-weight: 400;
-  line-height: 0.98;
+  line-height: 1;
   letter-spacing: -0.045em;
 }
 
 .groupLead {
-  font-size: 1.7rem;
+  font-size: 2.2rem;
   font-weight: 300;
-  line-height: 1.55;
+  line-height: 1.52;
   color: var(--gray-dark);
 }
 
@@ -204,7 +204,7 @@
 
 .row {
   display: grid;
-  grid-template-columns: 5rem minmax(0, 1fr) 27rem 5.4rem;
+  grid-template-columns: 5.5rem minmax(0, 1fr) 33rem 5.4rem;
   gap: 2.6rem;
   align-items: center;
   padding: 3.2rem 1rem;
@@ -223,33 +223,36 @@
 }
 
 .rowNum {
-  font-size: 1.3rem;
+  font-size: 1.6rem;
   letter-spacing: 0.12em;
   color: var(--gray);
 }
 
 .rowMain h4 {
-  font-size: 3rem;
+  font-size: 3.2rem;
   font-weight: 400;
-  line-height: 1.02;
+  line-height: 1.05;
   letter-spacing: -0.04em;
 }
 
 .rowMain p {
-  max-width: 62rem;
-  margin-top: 1.1rem;
-  font-size: 1.6rem;
+  max-width: 68rem;
+  margin-top: 1.2rem;
+  font-size: 2.15rem;
   font-weight: 300;
-  line-height: 1.45;
+  line-height: 1.48;
   color: var(--gray-dark);
   transition: color 0.35s ease;
 }
 
 .row:hover .rowMain p,
-.row:focus-visible .rowMain p,
+.row:focus-visible .rowMain p {
+  color: #c6c6c6;
+}
+
 .row:hover .rowNum,
 .row:focus-visible .rowNum {
-  color: #bcbcbc;
+  color: var(--accent);
 }
 
 .rowTags {
@@ -259,10 +262,10 @@
 }
 
 .rowTags span {
-  padding: 0.8rem 1.2rem;
+  padding: 0.85rem 1.35rem;
   border: 1px solid #d4d4d4;
   border-radius: 10rem;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   font-weight: 400;
   white-space: nowrap;
   color: var(--gray-dark);
@@ -273,8 +276,8 @@
 
 .row:hover .rowTags span,
 .row:focus-visible .rowTags span {
-  border-color: rgba(255, 255, 255, 0.3);
-  color: #d8d8d8;
+  border-color: rgba(255, 195, 0, 0.65);
+  color: var(--accent);
 }
 
 .rowArrow {
@@ -297,9 +300,9 @@
 
 .row:hover .rowArrow,
 .row:focus-visible .rowArrow {
-  border-color: var(--white);
-  background: var(--white);
-  color: var(--ink);
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
   transform: rotate(45deg);
 }
 
@@ -356,24 +359,24 @@
 }
 
 .stepIndex {
-  font-size: 1.3rem;
+  font-size: 1.6rem;
   letter-spacing: 0.14em;
-  color: #7d7d7d;
+  color: #9a9a9a;
 }
 
 .step h3 {
   margin-top: auto;
-  font-size: 3.4rem;
+  font-size: 3.6rem;
   font-weight: 400;
   letter-spacing: -0.04em;
 }
 
 .step p {
   margin-top: 1.8rem;
-  font-size: 1.6rem;
+  font-size: 2.15rem;
   font-weight: 300;
-  line-height: 1.55;
-  color: #a8a8a8;
+  line-height: 1.52;
+  color: #c2c2c2;
 }
 
 .pathwayFoot {
@@ -387,11 +390,11 @@
 }
 
 .pathwayFoot p {
-  max-width: 58rem;
-  font-size: 1.7rem;
+  max-width: 64rem;
+  font-size: 2.2rem;
   font-weight: 300;
   line-height: 1.5;
-  color: #bdbdbd;
+  color: #cfcfcf;
 }
 
 .pathwayFoot :global(.btn) {
@@ -401,7 +404,8 @@
 }
 
 .pathwayFoot :global(.btn):hover {
-  background: #e5e5e5;
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 /* ---------- closing cta ---------- */
@@ -431,9 +435,9 @@
 }
 
 .ctaCard > p {
-  max-width: 64rem;
+  max-width: 72rem;
   margin-top: 2.4rem;
-  font-size: 1.9rem;
+  font-size: 2.35rem;
   font-weight: 300;
   line-height: 1.5;
   color: var(--gray-dark);
@@ -498,6 +502,10 @@
     font-size: 4.2rem;
   }
 
+  .factLabel {
+    font-size: 1.7rem;
+  }
+
   .directory {
     padding: 6rem 3.8rem 7rem;
   }
@@ -512,8 +520,8 @@
   }
 
   .directoryLead {
-    max-width: 60rem;
-    font-size: 1.9rem;
+    max-width: 64rem;
+    font-size: 2rem;
   }
 
   .groups {
@@ -532,8 +540,9 @@
 
   .groupLead {
     grid-column: 2;
-    max-width: 54rem;
+    max-width: 58rem;
     margin-top: -1.2rem;
+    font-size: 1.85rem;
   }
 
   .groupTitle {
@@ -552,6 +561,10 @@
 
   .rowMain h4 {
     font-size: 2.6rem;
+  }
+
+  .rowMain p {
+    font-size: 1.8rem;
   }
 
   .rowArrow {
@@ -593,10 +606,18 @@
     margin-top: 2.4rem;
   }
 
+  .step p {
+    font-size: 1.85rem;
+  }
+
   .pathwayFoot {
     flex-direction: column;
     align-items: flex-start;
     gap: 2.8rem;
+  }
+
+  .pathwayFoot p {
+    font-size: 1.85rem;
   }
 
   .cta {
@@ -609,6 +630,10 @@
 
   .ctaCard h2 {
     font-size: 4.8rem;
+  }
+
+  .ctaCard > p {
+    font-size: 1.95rem;
   }
 
   .ctaActions {
@@ -630,7 +655,7 @@
   }
 
   .heroAside {
-    font-size: 1.3rem;
+    font-size: 1.45rem;
   }
 
   .title {
@@ -638,7 +663,7 @@
   }
 
   .lead {
-    font-size: 1.9rem;
+    font-size: 2.05rem;
   }
 
   .heroActions {
@@ -656,7 +681,7 @@
   }
 
   .factLabel {
-    font-size: 1.35rem;
+    font-size: 1.6rem;
   }
 
   .directory {
@@ -677,7 +702,7 @@
   }
 
   .groupLead {
-    font-size: 1.55rem;
+    font-size: 1.8rem;
   }
 
   .row {
@@ -686,11 +711,11 @@
   }
 
   .rowMain h4 {
-    font-size: 2.3rem;
+    font-size: 2.4rem;
   }
 
   .rowMain p {
-    font-size: 1.45rem;
+    font-size: 1.75rem;
   }
 
   .rowArrow {
@@ -708,7 +733,7 @@
   }
 
   .step p {
-    font-size: 1.5rem;
+    font-size: 1.8rem;
   }
 
   .cta {
@@ -724,6 +749,6 @@
   }
 
   .ctaCard > p {
-    font-size: 1.65rem;
+    font-size: 1.85rem;
   }
 }

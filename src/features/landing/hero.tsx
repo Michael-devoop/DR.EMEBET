@@ -36,7 +36,7 @@ export function Hero({ videoSlotRef }: { videoSlotRef: RefObject<HTMLDivElement 
                 {line.strong && (
                   <>
                     <em>{HERO.heroEm}</em>
-                    {HERO.heroTail}
+                    <span className={styles.tail}>{HERO.heroTail}</span>
                   </>
                 )}
               </span>

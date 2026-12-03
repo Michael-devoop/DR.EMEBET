@@ -198,7 +198,7 @@ export function AboutPage() {
               </div>
               <Reveal delay={0.1}>
                 <ActionLink
-                  href="/#contact"
+                  href="/contact"
                   icon={<ArrowUpRightIcon />}
                   className={styles.communityCta}
                 >
@@ -236,7 +236,7 @@ export function AboutPage() {
               <p className={styles.visitLead}>{VISIT.lead}</p>
               <div className={styles.visitActions}>
                 <ActionLink
-                  href="/#contact"
+                  href="/contact"
                   icon={<ArrowUpRightIcon />}
                   size="lg"
                   className={styles.book}

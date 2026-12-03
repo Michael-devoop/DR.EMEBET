@@ -1,0 +1,475 @@
+/* ============================================================
+   Contact page — Dr. Emebet Special Dental Clinic
+   ============================================================ */
+
+.hero {
+  padding: 9rem 3.3rem 8rem;
+}
+
+.heroTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding-bottom: 2.4rem;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.heroAside {
+  font-size: 1.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray-dark);
+}
+
+.title {
+  margin-top: 5.6rem;
+  font-size: 12rem;
+  font-weight: 400;
+  line-height: 0.82;
+  letter-spacing: -0.06em;
+}
+
+.title em {
+  font-weight: 200;
+  border-bottom: 0.09em solid var(--accent);
+  padding-bottom: 0.04em;
+}
+
+.heroFoot {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6rem;
+  align-items: end;
+  margin-top: 4.8rem;
+}
+
+.lead {
+  max-width: 84rem;
+  font-size: 2.9rem;
+  font-weight: 300;
+  line-height: 1.42;
+  color: var(--gray-dark);
+}
+
+.heroActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.call {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding-left: 0.4rem;
+  font-size: 2rem;
+  font-weight: 400;
+  color: var(--gray-dark);
+  transition: color 0.25s ease;
+}
+
+.call svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.call:hover {
+  color: var(--ink);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 6.8rem;
+  border-top: 1px solid #d8d8d8;
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 3rem 3rem 0 0;
+}
+
+.fact + .fact {
+  padding-left: 3rem;
+  border-left: 1px solid #d8d8d8;
+}
+
+.factValue {
+  font-size: 4.6rem;
+  font-weight: 300;
+  letter-spacing: -0.06em;
+}
+
+.factLabel {
+  max-width: 28rem;
+  font-size: 1.95rem;
+  font-weight: 300;
+  line-height: 1.35;
+  color: var(--gray-dark);
+}
+
+/* ---------- request ---------- */
+
+.contact {
+  padding: 2rem 3.3rem 11rem;
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 3.3rem;
+  align-items: stretch;
+}
+
+.formCard {
+  padding: 5.6rem 5.4rem 6rem;
+  border-radius: var(--radius);
+  background: var(--light) url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193618/dremebet/img/bg-white.png") center / cover no-repeat;
+}
+
+.formTitle {
+  margin-top: 3.2rem;
+  font-size: 6.4rem;
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+}
+
+.formLead {
+  max-width: 62rem;
+  margin-top: 2.4rem;
+  font-size: 2.35rem;
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--gray-dark);
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 5.6rem 5rem;
+  border-radius: var(--radius);
+  background: #111 url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193616/dremebet/img/bg-black.png") center / cover no-repeat;
+  color: var(--white);
+}
+
+.detailsTitle {
+  margin-top: 3.2rem;
+  font-size: 6.4rem;
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+}
+
+.detailsTitle em {
+  font-weight: 200;
+  color: var(--accent);
+}
+
+.detailsList {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  margin-top: 4rem;
+}
+
+.detail {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  gap: 1.6rem;
+  padding-top: 2.2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.detailIcon {
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 0.8rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.detailIcon svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.detailLabel {
+  font-size: 1.55rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #a8a8a8;
+}
+
+.detailValue {
+  margin-top: 0.6rem;
+  font-size: 2.35rem;
+  font-weight: 300;
+  line-height: 1.42;
+}
+
+.detailValue a {
+  transition: color 0.2s ease;
+}
+
+.detailValue a:hover {
+  color: var(--accent);
+}
+
+.detailsActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.8rem;
+  margin-top: 4.4rem;
+}
+
+.detailsButton {
+  background: var(--white);
+  color: var(--ink);
+}
+
+.detailsButton:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.detailsCall {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  font-size: 2rem;
+  transition: border-color 0.25s ease;
+}
+
+.detailsCall svg {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+.detailsCall:hover {
+  border-color: var(--accent);
+}
+
+/* ---------- visit ---------- */
+
+.visit {
+  padding: 11rem 3.3rem 12rem;
+  border-top: 1px solid #d8d8d8;
+}
+
+.visitHead {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: end;
+}
+
+.visitTitle {
+  margin-top: 3.2rem;
+  font-size: 8rem;
+  font-weight: 400;
+  line-height: 0.86;
+  letter-spacing: -0.05em;
+}
+
+.visitTitle em {
+  font-weight: 200;
+  border-bottom: 0.09em solid var(--accent);
+  padding-bottom: 0.04em;
+}
+
+.visitLead {
+  padding-bottom: 1rem;
+  font-size: 2.45rem;
+  font-weight: 300;
+  line-height: 1.48;
+  color: var(--gray-dark);
+}
+
+.visitGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 6rem;
+  border-top: 1px solid #d8d8d8;
+}
+
+.visitCard {
+  padding: 3.4rem 3.4rem 0 0;
+}
+
+.visitCard + .visitCard {
+  padding-left: 3.4rem;
+  border-left: 1px solid #d8d8d8;
+}
+
+.visitIndex {
+  font-size: 1.6rem;
+  letter-spacing: 0.14em;
+  color: var(--gray);
+}
+
+.visitCard h3 {
+  margin-top: 2.4rem;
+  font-size: 3.6rem;
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.visitCard p {
+  max-width: 44rem;
+  margin-top: 1.6rem;
+  font-size: 2.25rem;
+  font-weight: 300;
+  line-height: 1.52;
+  color: var(--gray-dark);
+}
+
+.visitCard a {
+  border-bottom: 1px solid var(--accent);
+}
+
+@media (max-width: 1023px) {
+  .hero {
+    padding: 5.2rem 1.6rem 4.8rem;
+  }
+
+  .heroTop {
+    gap: 2rem;
+    padding-bottom: 1.6rem;
+  }
+
+  .heroAside {
+    font-size: 1.4rem;
+    text-align: right;
+  }
+
+  .title {
+    margin-top: 3.6rem;
+    font-size: clamp(5rem, 16vw, 8.4rem);
+    line-height: 0.88;
+  }
+
+  .heroFoot {
+    grid-template-columns: 1fr;
+    gap: 2.8rem;
+    margin-top: 3.2rem;
+  }
+
+  .lead {
+    font-size: 2.15rem;
+  }
+
+  .heroActions {
+    gap: 1.4rem;
+  }
+
+  .facts {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 4rem;
+  }
+
+  .fact {
+    padding-top: 2rem;
+  }
+
+  .fact:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .fact:nth-child(n + 3) {
+    margin-top: 2rem;
+    border-top: 1px solid #d8d8d8;
+  }
+
+  .factValue {
+    font-size: 3.4rem;
+  }
+
+  .factLabel {
+    font-size: 1.65rem;
+  }
+
+  .contact {
+    padding: 1.6rem 1.6rem 7rem;
+  }
+
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .formCard,
+  .details {
+    padding: 3.2rem 2.4rem;
+  }
+
+  .formTitle,
+  .detailsTitle {
+    font-size: clamp(4.2rem, 12vw, 6rem);
+  }
+
+  .formLead {
+    font-size: 1.9rem;
+  }
+
+  .detailValue {
+    font-size: 2rem;
+  }
+
+  .detailsList {
+    margin-top: 3rem;
+  }
+
+  .detailsActions {
+    margin-top: 3.2rem;
+  }
+
+  .visit {
+    padding: 7rem 1.6rem 8rem;
+  }
+
+  .visitHead {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+  }
+
+  .visitTitle {
+    font-size: clamp(4.4rem, 12vw, 6.6rem);
+  }
+
+  .visitLead {
+    padding-bottom: 0;
+    font-size: 2rem;
+  }
+
+  .visitGrid {
+    grid-template-columns: 1fr;
+    margin-top: 4rem;
+  }
+
+  .visitCard {
+    padding: 2.8rem 0;
+  }
+
+  .visitCard p {
+    font-size: 1.85rem;
+  }
+
+  .visitCard + .visitCard {
+    padding-left: 0;
+    border-top: 1px solid #d8d8d8;
+    border-left: 0;
+  }
+}

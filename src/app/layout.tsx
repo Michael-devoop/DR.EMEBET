@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { instrumentSerif, montserrat, plaster } from "@/app/fonts";
+import { chillax } from "@/app/fonts";
 import { HashScroll } from "@/components/layout/hash-scroll";
 import "./globals.css";
 
@@ -25,7 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       data-base="/"
-      className={`${montserrat.variable} ${plaster.variable} ${instrumentSerif.variable}`}
+      className={chillax.variable}
     >
       <body>
         <HashScroll />

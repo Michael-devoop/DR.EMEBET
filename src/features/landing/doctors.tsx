@@ -1,17 +1,13 @@
 "use client";
 
-/* eslint-disable @next/next/no-img-element */
-
 import { useRef } from "react";
-import { DOCTORS } from "./content";
+import { CONTACT, DOCTORS } from "./content";
 import { useSplitReveal } from "./hooks";
 import { PhoneIcon } from "./icons";
-import { RevealLi, RevealP, SectionLabel } from "./ui";
+import { RevealLi, SectionLabel } from "./ui";
 import styles from "./doctors.module.css";
 
 const TITLE = "Technology that plans the result before we begin.";
-const TEXT =
-  "CBCT imaging, intraoral scanning, CAD/CAM milling and 3D printing are connected inside one institution, so diagnosis, surgery, design and production stay in step.";
 
 export function Doctors() {
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -20,21 +16,16 @@ export function Doctors() {
   return (
     <section className={styles.doctors} id="technology">
       <div className={styles.head}>
-        <div>
-          <SectionLabel index="03" light>
-            Technology & centers
-          </SectionLabel>
-          <h2 ref={titleRef} className={styles.title}>
-            {TITLE}
-          </h2>
-        </div>
-        <RevealP className={styles.text} delay={0.15}>
-          {TEXT}
-        </RevealP>
+        <SectionLabel index="03" light>
+          Technology & centers
+        </SectionLabel>
+        <h2 ref={titleRef} className={styles.title}>
+          {TITLE}
+        </h2>
       </div>
 
       <ul className={styles.grid}>
-        {DOCTORS.map((doctor) => (
+        {DOCTORS.slice(0, -1).map((doctor) => (
           <RevealLi
             key={doctor.name}
             delay={doctor.delay}
@@ -54,7 +45,7 @@ export function Doctors() {
               ) : null}
               <a
                 className={styles.call}
-                href="#contact"
+                href={CONTACT.phoneHref}
                 aria-label={`Call ${doctor.name}`}
               >
                 <PhoneIcon />

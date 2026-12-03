@@ -12,13 +12,15 @@
   margin-top: 3.6rem;
   font-size: 8rem;
   font-weight: 400;
-  line-height: 0.75;
-  letter-spacing: -0.05em;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
 }
 
 .title em {
-  font-weight: 300;
-  letter-spacing: -0.06em;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  border-bottom: 0.09em solid var(--accent);
+  padding-bottom: 0.04em;
 }
 
 /* ---------- stats ---------- */
@@ -26,32 +28,45 @@
 .stats {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 2.6rem 2.5rem;
-  margin-top: 6.2rem;
+  gap: 2rem 2.2rem;
+  margin-top: 4.2rem;
 }
 
 .stat {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  height: 22.1rem;
-  padding-top: 4.6rem;
+  height: 18rem;
+  padding-top: 3.2rem;
   border-radius: var(--radius);
   text-align: center;
 }
 
+.stat::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 4.8rem;
+  height: 0.35rem;
+  border-radius: 999px;
+  background: var(--accent);
+  transform: translateX(-50%);
+}
+
 .num {
-  font-size: 6.8rem;
-  font-weight: 500;
-  letter-spacing: -0.1em;
+  font-size: 5.8rem;
+  font-weight: 700;
+  letter-spacing: -0.06em;
   font-variant-numeric: tabular-nums;
 }
 
 .label {
-  margin-top: 1.8rem;
-  font-size: 3rem;
-  font-weight: 300;
-  line-height: 0.85;
+  margin-top: 1.2rem;
+  font-size: 2.4rem;
+  font-weight: 400;
+  line-height: 1.18;
   color: var(--gray);
 }
 
@@ -90,7 +105,7 @@
   .title {
     margin-top: 2rem;
     font-size: calc((100vw - 3.2rem) / 11.7);
-    line-height: 0.78;
+    line-height: 1.02;
   }
 
   .stats {
@@ -111,7 +126,7 @@
   .label {
     margin-top: 0.8rem;
     font-size: 1.3rem;
-    line-height: 0.85;
+    line-height: 1.18;
   }
 
   .label br {

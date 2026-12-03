@@ -115,7 +115,7 @@ export function Footer() {
 
       <Reveal className={styles.mark}>
         <span className={styles.word} aria-hidden="true">
-          Emebet
+          Dr. Emebet
         </span>
       </Reveal>
     </footer>

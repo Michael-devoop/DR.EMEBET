@@ -52,7 +52,7 @@ export function ServiceDetailPage({
               {service.summary}
             </RevealP>
             <Reveal className={styles.actions} delay={0.2}>
-              <ActionLink href="/#contact" icon={<ArrowUpRightIcon />} size="lg">
+              <ActionLink href="/contact" icon={<ArrowUpRightIcon />} size="lg">
                 Book a visit
               </ActionLink>
               <a className={styles.call} href="tel:+251116181357">
@@ -138,7 +138,7 @@ export function ServiceDetailPage({
               laboratory work or specialist input are explained before treatment
               begins, and all first visits are walk-ins.
             </p>
-            <ActionLink href="/#contact" icon={<ArrowUpRightIcon />}>
+            <ActionLink href="/contact" icon={<ArrowUpRightIcon />}>
               Ask about this service
             </ActionLink>
           </div>
@@ -206,7 +206,7 @@ export function ServiceDetailPage({
               Ababa. Call ahead if you would like guidance before arriving.
             </p>
             <div className={styles.ctaActions}>
-              <ActionLink href="/#contact" icon={<ArrowUpRightIcon />} size="lg">
+              <ActionLink href="/contact" icon={<ArrowUpRightIcon />} size="lg">
                 Plan your visit
               </ActionLink>
               <a className={styles.call} href="tel:+251116181357">

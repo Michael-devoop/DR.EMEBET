@@ -2,6 +2,8 @@
 
 /* eslint-disable @next/next/no-img-element */
 
+import type { Route } from "next";
+import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { SERVICES } from "./content";
 import { useSplitReveal } from "./hooks";
@@ -128,36 +130,38 @@ export function Services() {
           <ul ref={trackRef} className={styles.track}>
             {SERVICES.map((service) => {
               const card = (
-                <article className={styles.service}>
-                  <div className={styles.media}>
-                    <img
-                      className={styles.photo}
-                      src={service.photo}
-                      alt={service.photoAlt}
-                      width={service.photoW}
-                      height={service.photoH}
-                      loading="lazy"
-                    />
-                    <span className={styles.icon}>
+                <Link href={service.href as Route} className={styles.cardLink}>
+                  <article className={styles.service}>
+                    <div className={styles.media}>
                       <img
-                        src={service.icon}
-                        alt=""
-                        width={service.iconW}
-                        height={service.iconH}
+                        className={styles.photo}
+                        src={service.photo}
+                        alt={service.photoAlt}
+                        width={service.photoW}
+                        height={service.photoH}
                         loading="lazy"
                       />
-                    </span>
-                  </div>
-                  <h3 className={styles.name}>{service.title}</h3>
-                  <p className={styles.text}>{service.text}</p>
-                  <div className={styles.tags}>
-                    {service.tags.map((tag) => (
-                      <span key={tag} className={styles.tag}>
-                        {tag}
+                      <span className={styles.icon}>
+                        <img
+                          src={service.icon}
+                          alt=""
+                          width={service.iconW}
+                          height={service.iconH}
+                          loading="lazy"
+                        />
                       </span>
-                    ))}
-                  </div>
-                </article>
+                    </div>
+                    <h3 className={styles.name}>{service.title}</h3>
+                    <p className={styles.text}>{service.text}</p>
+                    <div className={styles.tags}>
+                      {service.tags.map((tag) => (
+                        <span key={tag} className={styles.tag}>
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  </article>
+                </Link>
               );
 
               if (!service.animateReveal) {

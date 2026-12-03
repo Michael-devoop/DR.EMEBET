@@ -1,6 +1,6 @@
 "use server";
 
-import { siteConfig } from "@/config/site";
+import { CONTACT } from "@/features/landing/content";
 import { deliverEnquiry } from "@/features/contact/deliver-enquiry";
 import { contactSchema, type ContactField } from "@/features/contact/schema";
 import type { ContactFormState } from "@/features/contact/types";
@@ -51,7 +51,7 @@ export async function submitEnquiry(
     console.error("Enquiry delivery failed", error);
     return {
       status: "error",
-      message: `We couldn't send your request. Please call ${siteConfig.contact.phone}.`,
+      message: `We couldn't send your request. Please call ${CONTACT.phone}.`,
       errors: {},
       values,
     };

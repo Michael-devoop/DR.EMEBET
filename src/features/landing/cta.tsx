@@ -3,7 +3,7 @@
 /* eslint-disable @next/next/no-img-element */
 
 import { CalendarIcon } from "./icons";
-import { ActionButton, Reveal, RevealH2, RevealP, SectionLabel } from "./ui";
+import { ActionLink, Reveal, RevealH2, RevealP, SectionLabel } from "./ui";
 import styles from "./cta.module.css";
 
 export function Cta() {
@@ -46,13 +46,14 @@ export function Cta() {
             loading="lazy"
           />
           <span className={styles.frame} aria-hidden="true" />
-          <ActionButton
+          <ActionLink
+            href="/contact"
             size="lg"
             className={styles.button}
             icon={<CalendarIcon />}
           >
             Book a Consultation
-          </ActionButton>
+          </ActionLink>
         </Reveal>
 
         <RevealP className={styles.text} delay={0.2}>

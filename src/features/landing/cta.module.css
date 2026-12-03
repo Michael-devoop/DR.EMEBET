@@ -49,6 +49,8 @@
 .title em {
   font-weight: 300;
   letter-spacing: -0.06em;
+  border-bottom: 0.09em solid var(--accent);
+  padding-bottom: 0.04em;
 }
 
 .media {
@@ -81,7 +83,8 @@
 }
 
 .button:hover {
-  background: var(--ink);
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 .button span:last-child svg {

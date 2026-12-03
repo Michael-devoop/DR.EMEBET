@@ -13,7 +13,7 @@
   gap: 3rem;
   padding-bottom: 2.2rem;
   border-bottom: 1px solid #d8d8d8;
-  font-size: 1.35rem;
+  font-size: 1.6rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--gray-dark);
@@ -61,10 +61,10 @@
 }
 
 .lead {
-  max-width: 74rem;
-  font-size: 2.5rem;
+  max-width: 82rem;
+  font-size: 2.9rem;
   font-weight: 300;
-  line-height: 1.4;
+  line-height: 1.42;
   color: var(--gray-dark);
 }
 
@@ -80,14 +80,14 @@
   align-items: center;
   gap: 1rem;
   padding-left: 0.4rem;
-  font-size: 1.6rem;
+  font-size: 2rem;
   color: var(--gray-dark);
   transition: color 0.25s ease;
 }
 
 .call svg {
-  width: 1.8rem;
-  height: 1.8rem;
+  width: 2rem;
+  height: 2rem;
 }
 
 .call:hover {
@@ -128,10 +128,10 @@
   display: flex;
   justify-content: space-between;
   gap: 2rem;
-  font-size: 1.3rem;
+  font-size: 1.6rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(255, 255, 255, 0.92);
 }
 
 /* ---------- overview ---------- */
@@ -162,16 +162,16 @@
   flex-direction: column;
   gap: 0.6rem;
   margin-top: 2rem;
-  font-size: 1.3rem;
+  font-size: 1.6rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--gray);
 }
 
 .overviewSide strong {
-  font-size: 1.5rem;
+  font-size: 2rem;
   font-weight: 400;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
   text-transform: none;
   color: var(--ink);
 }
@@ -181,9 +181,9 @@
 }
 
 .overviewBody p {
-  font-size: 2.6rem;
+  font-size: 2.9rem;
   font-weight: 300;
-  line-height: 1.45;
+  line-height: 1.48;
   letter-spacing: -0.015em;
   color: var(--ink);
 }
@@ -201,7 +201,7 @@
 
 .treatsHead {
   display: grid;
-  grid-template-columns: 1fr 40rem;
+  grid-template-columns: 1fr 48rem;
   gap: 6rem;
   align-items: end;
   padding-bottom: 5rem;
@@ -218,9 +218,9 @@
 
 .treatsLead {
   padding-bottom: 0.8rem;
-  font-size: 1.8rem;
+  font-size: 2.3rem;
   font-weight: 300;
-  line-height: 1.55;
+  line-height: 1.52;
   color: var(--gray-dark);
 }
 
@@ -240,15 +240,15 @@
 }
 
 .treatItem span {
-  font-size: 1.25rem;
+  font-size: 1.6rem;
   letter-spacing: 0.1em;
   color: var(--gray);
 }
 
 .treatItem p {
-  font-size: 2rem;
+  font-size: 2.4rem;
   font-weight: 300;
-  line-height: 1.35;
+  line-height: 1.4;
   letter-spacing: -0.01em;
 }
 
@@ -287,12 +287,12 @@
 }
 
 .includesText > p {
-  max-width: 52rem;
+  max-width: 58rem;
   margin-top: 2.8rem;
-  font-size: 1.8rem;
+  font-size: 2.3rem;
   font-weight: 300;
-  line-height: 1.55;
-  color: #b7b7b7;
+  line-height: 1.52;
+  color: #c8c8c8;
 }
 
 .includesText :global(.btn) {
@@ -302,7 +302,8 @@
 }
 
 .includesText :global(.btn):hover {
-  background: #e5e5e5;
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 .includeList {
@@ -311,7 +312,7 @@
 
 .includeList li {
   display: grid;
-  grid-template-columns: 4rem 1fr;
+  grid-template-columns: 4.4rem 1fr;
   gap: 2rem;
   align-items: baseline;
   padding: 2.6rem 0;
@@ -323,15 +324,15 @@
 }
 
 .includeList span {
-  font-size: 1.25rem;
+  font-size: 1.6rem;
   letter-spacing: 0.1em;
-  color: #7d7d7d;
+  color: #9a9a9a;
 }
 
 .includeList p {
-  font-size: 1.9rem;
+  font-size: 2.3rem;
   font-weight: 300;
-  line-height: 1.4;
+  line-height: 1.44;
 }
 
 /* ---------- related ---------- */
@@ -354,7 +355,7 @@
   align-items: center;
   gap: 1rem;
   padding-bottom: 0.6rem;
-  font-size: 1.5rem;
+  font-size: 1.8rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--gray-dark);
@@ -408,7 +409,7 @@
   align-items: center;
   justify-content: space-between;
   margin-top: 2.2rem;
-  font-size: 1.3rem;
+  font-size: 1.6rem;
   letter-spacing: 0.1em;
   color: var(--gray);
 }
@@ -421,22 +422,23 @@
 
 .card:hover .cardTop svg,
 .card:focus-visible .cardTop svg {
+  color: var(--accent);
   transform: rotate(45deg);
 }
 
 .card h3 {
   margin-top: 1.2rem;
-  font-size: 2.8rem;
+  font-size: 3rem;
   font-weight: 400;
-  line-height: 1.02;
+  line-height: 1.05;
   letter-spacing: -0.04em;
 }
 
 .card p {
   margin-top: 1.2rem;
-  font-size: 1.5rem;
+  font-size: 2rem;
   font-weight: 300;
-  line-height: 1.45;
+  line-height: 1.48;
   color: var(--gray-dark);
 }
 
@@ -466,9 +468,9 @@
 }
 
 .ctaCard > p {
-  max-width: 64rem;
+  max-width: 72rem;
   margin-top: 2.4rem;
-  font-size: 1.9rem;
+  font-size: 2.35rem;
   font-weight: 300;
   line-height: 1.5;
   color: var(--gray-dark);
@@ -567,7 +569,7 @@
 
   .treatsLead {
     max-width: 58rem;
-    font-size: 1.7rem;
+    font-size: 1.9rem;
   }
 
   .treatList {
@@ -576,7 +578,7 @@
   }
 
   .treatItem p {
-    font-size: 1.9rem;
+    font-size: 2.05rem;
   }
 
   .includes {
@@ -590,8 +592,16 @@
     font-size: 5.2rem;
   }
 
+  .includesText > p {
+    font-size: 1.95rem;
+  }
+
   .includeList {
     align-self: start;
+  }
+
+  .includeList p {
+    font-size: 2rem;
   }
 
   .related {
@@ -613,6 +623,10 @@
     aspect-ratio: 2 / 1;
   }
 
+  .card p {
+    font-size: 1.8rem;
+  }
+
   .cta {
     padding: 5rem 3.8rem 6rem;
   }
@@ -623,6 +637,10 @@
 
   .ctaCard h2 {
     font-size: 5.4rem;
+  }
+
+  .ctaCard > p {
+    font-size: 1.95rem;
   }
 
   .ctaActions {
@@ -641,7 +659,7 @@
     align-items: flex-start;
     flex-direction: column;
     gap: 1.2rem;
-    font-size: 1.2rem;
+    font-size: 1.4rem;
   }
 
   .title {
@@ -649,7 +667,7 @@
   }
 
   .lead {
-    font-size: 1.9rem;
+    font-size: 2.05rem;
   }
 
   .actions {
@@ -673,7 +691,7 @@
     left: 1.6rem;
     flex-direction: column;
     gap: 0.4rem;
-    font-size: 1.05rem;
+    font-size: 1.25rem;
   }
 
   .overview {
@@ -681,7 +699,7 @@
   }
 
   .overviewBody p {
-    font-size: 2rem;
+    font-size: 2.1rem;
   }
 
   .treats {
@@ -692,6 +710,10 @@
     font-size: 4.4rem;
   }
 
+  .treatsLead {
+    font-size: 1.8rem;
+  }
+
   .treatItem {
     grid-template-columns: 3.4rem 1fr;
     gap: 1.2rem;
@@ -699,7 +721,7 @@
   }
 
   .treatItem p {
-    font-size: 1.75rem;
+    font-size: 1.9rem;
   }
 
   .includes {
@@ -713,7 +735,7 @@
   }
 
   .includesText > p {
-    font-size: 1.65rem;
+    font-size: 1.85rem;
   }
 
   .includeList li {
@@ -723,7 +745,7 @@
   }
 
   .includeList p {
-    font-size: 1.7rem;
+    font-size: 1.85rem;
   }
 
   .related {
@@ -732,6 +754,10 @@
 
   .card h3 {
     font-size: 2.6rem;
+  }
+
+  .card p {
+    font-size: 1.75rem;
   }
 
   .cta {
@@ -747,6 +773,6 @@
   }
 
   .ctaCard > p {
-    font-size: 1.65rem;
+    font-size: 1.85rem;
   }
 }

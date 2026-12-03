@@ -2,6 +2,7 @@ export type NavItem = { href: string; label: string; current?: boolean };
 
 export type Service = {
   title: string;
+  href: string;
   text: string;
   photo: string;
   photoAlt: string;
@@ -41,7 +42,7 @@ export const NAV: NavItem[] = [
   { href: "/about", label: "About us" },
   { href: "/services", label: "Services" },
   { href: "/technology", label: "Technology" },
-  { href: "#contact", label: "Contact" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export const HERO = {
@@ -78,6 +79,7 @@ export const SERVICES: Service[] = [
     iconW: 54,
     iconH: 54,
     title: "Implantology & Oral Rehabilitation",
+    href: "/services/implantology-oral-rehabilitation",
     text: "From single implants to full-arch reconstruction and advanced bone grafting",
     tags: ["Surgical", "Digital planning"],
     animateReveal: true,
@@ -92,6 +94,7 @@ export const SERVICES: Service[] = [
     iconW: 54,
     iconH: 54,
     title: "Prosthodontics",
+    href: "/services/prosthodontics",
     text: "Zirconia crowns, bridges, veneers, dentures and full-mouth rehabilitation",
     tags: ["In-house lab", "CAD/CAM"],
     animateReveal: true,
@@ -106,6 +109,7 @@ export const SERVICES: Service[] = [
     iconW: 93,
     iconH: 93,
     title: "Orthodontics & ED Aligners",
+    href: "/services/orthodontics-ed-aligners",
     text: "Fixed braces, aesthetic systems and our own digitally produced clear aligners",
     tags: ["Braces", "ED Aligners"],
     animateReveal: true,
@@ -120,6 +124,7 @@ export const SERVICES: Service[] = [
     iconW: 54,
     iconH: 54,
     title: "Laser Oral Medicine",
+    href: "/services/laser-oral-medicine",
     text: "Surgical laser care, photobiomodulation and management of orofacial pain",
     tags: ["Laser surgery", "Neurosensory"],
     delay: 0,
@@ -133,6 +138,7 @@ export const SERVICES: Service[] = [
     iconW: 65,
     iconH: 65,
     title: "Endodontics & Restorative",
+    href: "/services/endodontics",
     text: "Root canal therapy, retreatment, composite restorations and tooth preservation",
     tags: ["Microscope", "Laser assisted"],
     delay: 0,
@@ -146,6 +152,7 @@ export const SERVICES: Service[] = [
     iconW: 54,
     iconH: 54,
     title: "Preventive & Family Care",
+    href: "/services/general-preventive-dentistry",
     text: "Check-ups, hygiene, pediatric and geriatric dentistry, and special care",
     tags: ["All ages", "Prevention"],
     delay: 0,
@@ -285,7 +292,7 @@ export const FOOTER_CLINIC = [
   { label: "Services", href: "/services" },
   { label: "Technology", href: "/technology" },
   { label: "FAQ", href: "#faq" },
-  { label: "Contact", href: "#contact" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export const FOOTER_SERVICES = [

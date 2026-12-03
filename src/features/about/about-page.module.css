@@ -16,7 +16,7 @@
 }
 
 .heroAside {
-  font-size: 1.5rem;
+  font-size: 1.7rem;
   font-weight: 400;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -36,11 +36,11 @@
 }
 
 .lead {
-  max-width: 78rem;
+  max-width: 84rem;
   margin-top: 4.4rem;
-  font-size: 2.6rem;
+  font-size: 3rem;
   font-weight: 300;
-  line-height: 1.35;
+  line-height: 1.38;
   color: var(--gray-dark);
 }
 
@@ -70,11 +70,11 @@
 }
 
 .factLabel {
-  max-width: 22rem;
-  font-size: 1.6rem;
+  max-width: 28rem;
+  font-size: 2rem;
   font-weight: 300;
-  line-height: 1.25;
-  color: var(--gray);
+  line-height: 1.35;
+  color: var(--gray-dark);
 }
 
 /* ---------- story ---------- */
@@ -104,34 +104,34 @@
 .storyBody {
   display: flex;
   flex-direction: column;
-  gap: 2.6rem;
-  max-width: 96rem;
+  gap: 2.8rem;
+  max-width: 98rem;
   margin-top: 5rem;
 }
 
 .storyBody p {
-  font-size: 2.3rem;
+  font-size: 2.6rem;
   font-weight: 300;
-  line-height: 1.5;
+  line-height: 1.52;
   color: var(--gray-dark);
 }
 
 .storyBody p:first-child {
-  font-size: 2.8rem;
+  font-size: 3.1rem;
   color: var(--ink);
   line-height: 1.42;
 }
 
 .quote {
   position: relative;
-  max-width: 96rem;
+  max-width: 98rem;
   margin-top: 5.4rem;
   padding: 3.8rem 4.2rem 3.8rem 8.4rem;
   border-radius: var(--radius);
   background: var(--light) url("https://res.cloudinary.com/dkceowz64/image/upload/f_auto,q_auto/v1796193618/dremebet/img/bg-white.png") center / cover no-repeat;
-  font-size: 2.5rem;
+  font-size: 2.8rem;
   font-weight: 300;
-  line-height: 1.34;
+  line-height: 1.38;
 }
 
 .quote > span {
@@ -179,12 +179,12 @@
 }
 
 .statLabel {
-  max-width: 23rem;
+  max-width: 28rem;
   margin-top: 1.6rem;
-  font-size: 1.6rem;
+  font-size: 2rem;
   font-weight: 300;
-  line-height: 1.3;
-  color: #9a9a9a;
+  line-height: 1.35;
+  color: #b5b5b5;
 }
 
 /* ---------- values ---------- */
@@ -195,7 +195,7 @@
 
 .valuesHead {
   display: grid;
-  grid-template-columns: 1fr 44rem;
+  grid-template-columns: 1fr 48rem;
   gap: 6rem;
   align-items: end;
 }
@@ -215,9 +215,9 @@
 
 .valuesLead {
   padding-bottom: 1rem;
-  font-size: 2.1rem;
+  font-size: 2.4rem;
   font-weight: 300;
-  line-height: 1.4;
+  line-height: 1.45;
   color: var(--gray-dark);
 }
 
@@ -244,31 +244,31 @@
 
 .valueIndex {
   margin-bottom: auto;
-  font-size: 1.4rem;
+  font-size: 1.6rem;
   letter-spacing: 0.14em;
   color: var(--gray);
 }
 
 .valueTitle {
-  max-width: 34rem;
+  max-width: 36rem;
   margin-top: 6rem;
-  font-size: 3.6rem;
+  font-size: 3.8rem;
   font-weight: 400;
-  line-height: 1;
+  line-height: 1.04;
   letter-spacing: -0.04em;
 }
 
 .valueText {
-  max-width: 48rem;
+  max-width: 54rem;
   margin-top: 2rem;
-  font-size: 1.7rem;
+  font-size: 2.2rem;
   font-weight: 300;
-  line-height: 1.45;
+  line-height: 1.5;
   color: var(--gray-dark);
 }
 
 .value:first-child .valueText {
-  color: #a8a8a8;
+  color: #c2c2c2;
 }
 
 /* ---------- technology ---------- */
@@ -281,7 +281,7 @@
 
 .techTop {
   display: grid;
-  grid-template-columns: 1fr 44rem;
+  grid-template-columns: 1fr 48rem;
   gap: 6rem;
   align-items: end;
 }
@@ -301,10 +301,10 @@
 
 .techLead {
   padding-bottom: 1rem;
-  font-size: 1.9rem;
+  font-size: 2.3rem;
   font-weight: 300;
-  line-height: 1.45;
-  color: #9a9a9a;
+  line-height: 1.48;
+  color: #b5b5b5;
 }
 
 .techList {
@@ -314,7 +314,7 @@
 
 .techItem {
   display: grid;
-  grid-template-columns: 7rem 1fr 40rem;
+  grid-template-columns: 7rem 1fr 44rem;
   gap: 5rem;
   align-items: start;
   padding: 4.6rem 0;
@@ -322,9 +322,9 @@
 }
 
 .techIndex {
-  font-size: 1.6rem;
+  font-size: 1.8rem;
   letter-spacing: 0.1em;
-  color: #777;
+  color: #8a8a8a;
 }
 
 .techNameRow {
@@ -335,51 +335,51 @@
 }
 
 .techNameRow h3 {
-  font-size: 3.2rem;
+  font-size: 3.4rem;
   font-weight: 400;
   line-height: 1;
   letter-spacing: -0.04em;
 }
 
 .techNameRow span {
-  font-size: 1.3rem;
-  letter-spacing: 0.13em;
+  font-size: 1.6rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #9a9a9a;
+  color: #a8a8a8;
 }
 
 .techInfo p {
-  max-width: 74rem;
+  max-width: 76rem;
   margin-top: 2rem;
-  font-size: 1.7rem;
+  font-size: 2.2rem;
   font-weight: 300;
-  line-height: 1.5;
-  color: #a8a8a8;
+  line-height: 1.52;
+  color: #c2c2c2;
 }
 
 .techFacts {
   display: flex;
   flex-direction: column;
-  gap: 1.4rem;
+  gap: 1.5rem;
   padding-top: 0.6rem;
-  font-size: 1.5rem;
+  font-size: 1.9rem;
   font-weight: 300;
-  color: #c9c9c9;
+  color: #d4d4d4;
 }
 
 .techFacts li {
   position: relative;
-  padding-left: 1.8rem;
-  line-height: 1.3;
+  padding-left: 2rem;
+  line-height: 1.38;
 }
 
 .techFacts li::before {
   position: absolute;
-  top: 0.55rem;
+  top: 0.85rem;
   left: 0;
-  width: 0.5rem;
-  height: 0.5rem;
-  background: #666;
+  width: 0.55rem;
+  height: 0.55rem;
+  background: #888;
   content: "";
 }
 
@@ -392,19 +392,19 @@
 }
 
 .partnerLabel {
-  font-size: 1.3rem;
-  letter-spacing: 0.14em;
+  font-size: 1.6rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #777;
+  color: #9a9a9a;
 }
 
 .partners ul {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem 2.4rem;
-  font-size: 1.8rem;
+  font-size: 2.1rem;
   font-weight: 300;
-  color: #c9c9c9;
+  color: #d4d4d4;
 }
 
 /* ---------- community ---------- */
@@ -432,15 +432,15 @@
 .communityBody {
   display: flex;
   flex-direction: column;
-  gap: 2.4rem;
-  max-width: 80rem;
+  gap: 2.6rem;
+  max-width: 82rem;
   margin-top: 4rem;
 }
 
 .communityBody p {
-  font-size: 2.1rem;
+  font-size: 2.5rem;
   font-weight: 300;
-  line-height: 1.5;
+  line-height: 1.52;
   color: var(--gray-dark);
 }
 
@@ -465,11 +465,11 @@
 }
 
 .communityCard > p {
-  max-width: 40rem;
+  max-width: 44rem;
   margin-top: 2.4rem;
-  font-size: 2rem;
+  font-size: 2.3rem;
   font-weight: 300;
-  line-height: 1.4;
+  line-height: 1.45;
   color: var(--gray-dark);
 }
 
@@ -522,12 +522,12 @@
 }
 
 .visitLead {
-  max-width: 58rem;
+  max-width: 60rem;
   margin-top: 3rem;
-  font-size: 2.1rem;
+  font-size: 2.4rem;
   font-weight: 300;
   line-height: 1.5;
-  color: #a8a8a8;
+  color: #c2c2c2;
 }
 
 .visitBody {
@@ -544,16 +544,16 @@
 
 .visitMeta dt {
   margin-bottom: 0.8rem;
-  font-size: 1.3rem;
+  font-size: 1.6rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #777;
+  color: #9a9a9a;
 }
 
 .visitMeta dd {
-  font-size: 2.1rem;
+  font-size: 2.4rem;
   font-weight: 300;
-  line-height: 1.35;
+  line-height: 1.38;
 }
 
 .visitActions {
@@ -621,8 +621,8 @@
 
   .lead {
     margin-top: 2.4rem;
-    font-size: 1.7rem;
-    line-height: 1.45;
+    font-size: 2rem;
+    line-height: 1.48;
   }
 
   .facts {
@@ -655,8 +655,8 @@
   }
 
   .factLabel {
-    max-width: 18rem;
-    font-size: 1.4rem;
+    max-width: 22rem;
+    font-size: 1.65rem;
     text-align: right;
   }
 
@@ -685,7 +685,7 @@
 
   .storyBody p,
   .storyBody p:first-child {
-    font-size: 1.55rem;
+    font-size: 1.85rem;
     line-height: 1.55;
   }
 
@@ -693,8 +693,8 @@
     margin-top: 3.2rem;
     padding: 2.4rem 2.2rem 2.4rem 5.6rem;
     border-radius: 1.4rem;
-    font-size: 1.55rem;
-    line-height: 1.45;
+    font-size: 1.85rem;
+    line-height: 1.48;
   }
 
   .quote > span {
@@ -738,8 +738,8 @@
 
   .statLabel {
     margin-top: 1rem;
-    font-size: 1.25rem;
-    line-height: 1.3;
+    font-size: 1.55rem;
+    line-height: 1.35;
   }
 
   .values {
@@ -761,7 +761,7 @@
   .valuesLead,
   .techLead {
     padding-bottom: 0;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     line-height: 1.5;
   }
 
@@ -779,13 +779,13 @@
 
   .valueTitle {
     margin-top: 4.4rem;
-    font-size: 2.5rem;
+    font-size: 2.6rem;
   }
 
   .valueText {
     margin-top: 1.4rem;
-    font-size: 1.4rem;
-    line-height: 1.5;
+    font-size: 1.75rem;
+    line-height: 1.52;
   }
 
   .tech {
@@ -809,7 +809,7 @@
   }
 
   .techIndex {
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     padding-top: 0.4rem;
   }
 
@@ -820,24 +820,24 @@
   }
 
   .techNameRow h3 {
-    font-size: 2.1rem;
+    font-size: 2.3rem;
   }
 
   .techNameRow span {
-    font-size: 1.1rem;
+    font-size: 1.35rem;
   }
 
   .techInfo p {
     margin-top: 1.4rem;
-    font-size: 1.4rem;
-    line-height: 1.5;
+    font-size: 1.75rem;
+    line-height: 1.52;
   }
 
   .techFacts {
     grid-column: 2;
     gap: 0.9rem;
     margin-top: 0.4rem;
-    font-size: 1.25rem;
+    font-size: 1.55rem;
   }
 
   .partners {
@@ -846,12 +846,12 @@
   }
 
   .partnerLabel {
-    font-size: 1.1rem;
+    font-size: 1.35rem;
   }
 
   .partners ul {
     gap: 0.8rem 1.6rem;
-    font-size: 1.4rem;
+    font-size: 1.65rem;
   }
 
   .community {
@@ -875,7 +875,7 @@
   }
 
   .communityBody p {
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     line-height: 1.55;
   }
 
@@ -895,8 +895,8 @@
 
   .communityCard > p {
     margin-top: 1.6rem;
-    font-size: 1.5rem;
-    line-height: 1.45;
+    font-size: 1.8rem;
+    line-height: 1.48;
   }
 
   .communityLogos {
@@ -931,7 +931,7 @@
   }
 
   .visitLead {
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     line-height: 1.55;
   }
 
@@ -949,7 +949,7 @@
   }
 
   .visitMeta dd {
-    font-size: 1.55rem;
+    font-size: 1.8rem;
   }
 
   .visitActions {
